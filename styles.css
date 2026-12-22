@@ -54,9 +54,9 @@
   --accent: var(--teal);
   --accent-rgb: var(--teal-rgb);
 
-  --font-body: "DengXian", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
-  --font-latin: "Manrope", "DengXian", "Microsoft YaHei", sans-serif;
-  --font-display: "Space Grotesk", "DengXian", "Microsoft YaHei", sans-serif;
+  --font-body: "Manrope", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-latin: "Manrope", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Space Grotesk", "Manrope", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --font-math: "Newsreader", Georgia, "Times New Roman", serif;
 
   --topbar-h: 68px;
@@ -1347,7 +1347,7 @@ svg {
 .hero-title {
   margin: 27px 0 20px;
   color: var(--ink);
-  font-size: 148px;
+  font-size: 140px;
   font-weight: 700;
   line-height: 0.94;
   letter-spacing: -0.07em;
@@ -1516,9 +1516,10 @@ svg {
 .orbit-center .plus {
   display: block;
   margin: 5px 0 2px;
-  font-family: var(--font-math);
-  font-size: 29px;
-  font-style: italic;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   line-height: 1;
   color: var(--ink-2);
 }
@@ -1736,6 +1737,142 @@ svg {
   font-weight: 600;
   line-height: 1.42;
   color: var(--faint);
+}
+
+/* The shorter, data-first cards on the English deck */
+.paper-card.idea-card {
+  min-height: 448px;
+  padding: 24px 22px 20px;
+}
+
+.idea-card .paper-card-top {
+  margin-bottom: 12px;
+}
+
+.idea-card .paper-card-sub {
+  min-height: 0;
+  margin: 4px 0 0;
+  font-size: 18px;
+}
+
+.idea-kicker {
+  margin: 20px 0 6px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: rgb(var(--pc-rgb));
+}
+
+.idea-desc {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.idea-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(var(--pc-rgb), 0.19);
+}
+
+.idea-metric strong {
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: rgb(var(--pc-rgb));
+}
+
+.idea-metric span {
+  font-family: var(--font-latin);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--faint);
+}
+
+/* Five-step agent pipeline on the DexTutor slide */
+.mini-pipeline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.mini-step {
+  --flow-rgb: var(--coral-rgb);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 211px;
+  padding: 19px 19px 17px;
+  border: 1px solid rgba(var(--flow-rgb), 0.25);
+  border-radius: 20px;
+  background: linear-gradient(155deg, rgba(251, 249, 243, 0.88), rgba(var(--flow-rgb), 0.07));
+}
+
+.mini-step:nth-child(2) { --flow-rgb: var(--gold-rgb); }
+.mini-step:nth-child(3) { --flow-rgb: var(--teal-rgb); }
+.mini-step:nth-child(4) { --flow-rgb: var(--blue-rgb); }
+.mini-step:nth-child(5) { --flow-rgb: var(--violet-rgb); }
+
+.mini-step:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -21px;
+  top: 48%;
+  z-index: 2;
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--faint);
+}
+
+.mini-step .step-no {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: rgb(var(--flow-rgb));
+}
+
+.mini-step h3 {
+  margin: 17px 0 8px;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.mini-step p {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.38;
+  color: var(--ink-2);
+}
+
+.mini-step .step-note {
+  display: block;
+  margin-top: auto;
+  padding-top: 11px;
+  font-family: var(--font-latin);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--faint);
+}
+
+.stat-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .bottom-note {

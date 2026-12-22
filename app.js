@@ -56,7 +56,7 @@
   }
 
   function slideLabel(slide, index) {
-    return "第 " + (index + 1) + " 页，共 " + total + " 页：" + slideTitle(slide);
+    return "Slide " + (index + 1) + " of " + total + ": " + slideTitle(slide);
   }
 
   function slideAccent(slide) {
@@ -167,7 +167,7 @@
       button.type = "button";
       button.className = "toc-item";
       button.setAttribute("data-index", String(index));
-      button.setAttribute("aria-label", "跳到第 " + (index + 1) + " 页：" + slideTitle(slide));
+      button.setAttribute("aria-label", "Go to slide " + (index + 1) + ": " + slideTitle(slide));
 
       var number = document.createElement("span");
       number.className = "toc-num";
@@ -374,7 +374,7 @@
     active.setAttribute("aria-label", slideLabel(active, next));
 
     updateContentsCurrent(next);
-    liveRegion.textContent = "第 " + (next + 1) + " 页，共 " + total + " 页：" + slideTitle(active);
+    liveRegion.textContent = "Slide " + (next + 1) + " of " + total + ": " + slideTitle(active);
     playActiveVideos();
 
     if (!options.fromLocation) {
@@ -413,18 +413,18 @@
     if (!document.fullscreenElement) {
       var request = deck.requestFullscreen || deck.webkitRequestFullscreen;
       if (!request) {
-        showToast("浏览器不支持全屏，请按 F11。");
+        showToast("Fullscreen is not supported; press F11.");
         return;
       }
       try {
         var result = request.call(deck);
         if (result && typeof result.catch === "function") {
           result.catch(function () {
-            showToast("进入全屏被浏览器拦截；可以按 F11。");
+            showToast("Fullscreen was blocked; press F11.");
           });
         }
       } catch (error) {
-        showToast("进入全屏失败；可以按 F11。");
+        showToast("Could not enter fullscreen; press F11.");
       }
     } else if (document.exitFullscreen) {
       document.exitFullscreen().catch(function () {});
@@ -434,9 +434,9 @@
   function syncFullscreenState() {
     var isFull = Boolean(document.fullscreenElement);
     fullscreenBtn.setAttribute("aria-pressed", isFull ? "true" : "false");
-    fullscreenBtn.setAttribute("aria-label", isFull ? "退出全屏 (F)" : "进入全屏 (F)");
+    fullscreenBtn.setAttribute("aria-label", isFull ? "Exit fullscreen (F)" : "Enter fullscreen (F)");
     if (fullscreenLabel) {
-      fullscreenLabel.textContent = isFull ? "退出全屏" : "全屏";
+      fullscreenLabel.textContent = isFull ? "Exit fullscreen" : "Fullscreen";
     }
   }
 
@@ -563,7 +563,7 @@
   buildContents();
   slides.forEach(function (slide) {
     slide.setAttribute("role", "group");
-    slide.setAttribute("aria-roledescription", "幻灯片");
+    slide.setAttribute("aria-roledescription", "slide");
   });
   counterTotal.textContent = String(total);
   progress.setAttribute("aria-valuemax", String(total));

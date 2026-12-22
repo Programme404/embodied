@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f4f0e6">
-  <meta name="description" content="具身智能近期文献更新：以 SimToolReal、Super Visual Mimic、SuperSONIC、DexTutor、DexForesight 为主线，整理策略抽象、世界模型、数据与接触前沿。">
-  <title>具身智能 · 近期文献更新 | Literature Update 2026.12</title>
+  <meta name="description" content="Embodied AI literature update: SimToolReal, Super Visual Mimic, SuperSONIC, DexTutor and DexForesight in five concepts, key data and diagrams.">
+  <title>Embodied AI · Literature Update · December 2026</title>
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#stage">跳到当前幻灯片</a>
+  <a class="skip-link" href="#stage">Skip to the current slide</a>
 
   <div class="deck" id="deck">
-    <header class="topbar" id="topbar" aria-label="演示控制">
-      <a class="brand" href="#/1" aria-label="具身智能文献更新，返回封面">
+    <header class="topbar" id="topbar" aria-label="Presentation controls">
+      <a class="brand" href="#/1" aria-label="Embodied AI literature update — back to title">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none">
             <circle cx="16" cy="16" r="10.2" stroke="currentColor" stroke-opacity=".44" stroke-width="1.2" stroke-dasharray="1.5 3.3"/>
@@ -34,28 +34,28 @@
 
       <div class="topbar-center" aria-live="off">
         <span class="section-dot" id="section-dot" aria-hidden="true"></span>
-        <span class="section-label" id="section-label">开场 · 具身智能：从策略抽象到可验证的监督</span>
+        <span class="section-label" id="section-label">Opening · Embodied AI — Literature Update</span>
       </div>
 
       <div class="topbar-right">
-        <button class="ctrl-btn" id="prev-btn" type="button" aria-label="上一页 (左方向键)" title="上一页 (← / PageUp)">
+        <button class="ctrl-btn" id="prev-btn" type="button" aria-label="Previous slide (Left arrow)" title="Previous slide (← / PageUp)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
         </button>
-        <button class="ctrl-btn" id="next-btn" type="button" aria-label="下一页 (右方向键)" title="下一页 (→ / Space)">
+        <button class="ctrl-btn" id="next-btn" type="button" aria-label="Next slide (Right arrow)" title="Next slide (→ / Space)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
         </button>
-        <div class="counter" aria-label="当前页数">
-          <span id="counter-current">01</span><span class="counter-slash">/</span><span id="counter-total">22</span>
+        <div class="counter" aria-label="Current slide number">
+          <span id="counter-current">01</span><span class="counter-slash">/</span><span id="counter-total">13</span>
         </div>
-        <button class="ctrl-btn" id="toc-toggle" type="button" aria-haspopup="dialog" aria-controls="toc-dialog" aria-expanded="false" aria-label="打开目录 (T)">
+        <button class="ctrl-btn" id="toc-toggle" type="button" aria-haspopup="dialog" aria-controls="toc-dialog" aria-expanded="false" aria-label="Open contents (T)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="7.3" height="7.3" rx="1.6"/><rect x="13.5" y="3.2" width="7.3" height="7.3" rx="1.6"/><rect x="3.2" y="13.5" width="7.3" height="7.3" rx="1.6"/><rect x="13.5" y="13.5" width="7.3" height="7.3" rx="1.6"/></svg>
-          <span class="ctrl-label">目录</span>
+          <span class="ctrl-label">Contents</span>
           <kbd>T</kbd>
         </button>
-        <button class="ctrl-btn" id="fullscreen-toggle" type="button" aria-label="进入全屏 (F)" aria-pressed="false" title="全屏 (F)">
+        <button class="ctrl-btn" id="fullscreen-toggle" type="button" aria-label="Enter fullscreen (F)" aria-pressed="false" title="Fullscreen (F)">
           <svg class="icon-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg>
           <svg class="icon-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg>
-          <span class="ctrl-label" id="fullscreen-label">全屏</span>
+          <span class="ctrl-label" id="fullscreen-label">Fullscreen</span>
           <kbd>F</kbd>
         </button>
       </div>
@@ -65,22 +65,22 @@
       <div class="stage-shell" id="stage-shell">
         <div class="stage" id="stage" data-dir="forward">
 
-          <!-- 01 · 封面 -->
-          <section class="slide slide--title accent-teal is-active" id="slide-1" data-slide="1" data-title="具身智能：从策略抽象到可验证的监督" data-group="开场" data-time="0:00–0:45" data-watermark="2026" role="group" aria-roledescription="幻灯片" aria-label="第 1 页，共 22 页：具身智能：从策略抽象到可验证的监督">
+          <!-- 01 · Title -->
+          <section class="slide slide--title accent-teal is-active" id="slide-1" data-slide="1" data-title="Embodied AI — Literature Update" data-group="Opening" data-time="0:00–0:40" data-watermark="2026" role="group" aria-roledescription="slide" aria-label="Slide 1 of 13: Embodied AI — Literature Update">
             <div class="title-grid">
               <div class="title-copy">
-                <div class="title-kicker reveal"><span class="pulse-dot" aria-hidden="true"></span><span>Group Meeting · 2026.12.22</span><span style="opacity:.45">/</span><span>Literature Update</span></div>
-                <h1 class="hero-title reveal d1">具身智能<span class="hero-line-2">近期<em>文献</em>更新</span></h1>
-                <p class="hero-deck reveal d2">五篇主线工作，四条前沿线索——沿着<strong>策略抽象 → 世界模型 → 可验证监督</strong>，重画具身智能的近期版图。</p>
+                <div class="title-kicker reveal"><span class="pulse-dot" aria-hidden="true"></span><span>Group meeting · 22 Dec 2026</span><span style="opacity:.45">/</span><span>Literature update</span></div>
+                <h1 class="hero-title reveal d1">Embodied AI<span class="hero-line-2"><em>Literature</em> update</span></h1>
+                <p class="hero-deck reveal d2">Five papers. One question: how do we turn <strong>expensive physical interaction</strong> into scalable learning signals?</p>
                 <div class="title-meta reveal d3">
-                  <span>5 篇主线精读</span><span class="slash" aria-hidden="true"></span>
-                  <span>4 条 PPT 前沿线索</span><span class="slash" aria-hidden="true"></span>
-                  <span>22 页 · 约 30 分钟</span>
+                  <span>5 papers</span><span class="slash" aria-hidden="true"></span>
+                  <span>4 frontier threads</span><span class="slash" aria-hidden="true"></span>
+                  <span>13 slides · ~25 min</span>
                 </div>
-                <div class="start-hint reveal d4"><kbd>→</kbd><span>或 <kbd>Space</kbd> 开始</span><span class="start-arrow" aria-hidden="true">↗</span><span><kbd>T</kbd> 打开目录</span></div>
+                <div class="start-hint reveal d4"><kbd>→</kbd><span>or <kbd>Space</kbd> to start</span><span class="start-arrow" aria-hidden="true">↗</span><span><kbd>T</kbd> contents</span></div>
               </div>
 
-              <div class="orbit-wrap reveal d2" aria-label="五篇主线论文关系图">
+              <div class="orbit-wrap reveal d2" aria-label="Five papers and their core abstractions">
                 <div class="orbit">
                   <svg class="orbit-svg" viewBox="0 0 690 690" aria-hidden="true">
                     <circle class="orbit-circle" cx="345" cy="345" r="286"/>
@@ -97,937 +97,426 @@
                   </svg>
                   <div class="orbit-center">
                     <span class="big">5</span>
-                    <span class="plus">×</span>
-                    <span class="small">papers</span>
-                    <span class="cn">如何把物理交互<br>变成可扩展的学习信号？</span>
+                    <span class="plus">papers</span>
+                    <span class="small">one question</span>
+                    <span class="cn">How do we turn physical interaction into a scalable signal?</span>
                   </div>
-                  <a class="orbit-node orbit-node--1" href="#/4"><span class="num">01</span><span class="name">SimToolReal</span><span class="zh">目标位姿</span></a>
-                  <a class="orbit-node orbit-node--2" href="#/6"><span class="num">02</span><span class="name">Super Visual Mimic</span><span class="zh">地形探针</span></a>
-                  <a class="orbit-node orbit-node--3" href="#/8"><span class="num">03</span><span class="name">SuperSONIC</span><span class="zh">意图 token</span></a>
-                  <a class="orbit-node orbit-node--4" href="#/10"><span class="num">04</span><span class="name">DexTutor</span><span class="zh">可验证教师</span></a>
-                  <a class="orbit-node orbit-node--5" href="#/12"><span class="num">05</span><span class="name">DexForesight</span><span class="zh">隐式预见</span></a>
+                  <a class="orbit-node orbit-node--1" href="#/3"><span class="num">01</span><span class="name">SimToolReal</span><span class="zh">Goal poses</span></a>
+                  <a class="orbit-node orbit-node--2" href="#/4"><span class="num">02</span><span class="name">Super Visual Mimic</span><span class="zh">Terrain probes</span></a>
+                  <a class="orbit-node orbit-node--3" href="#/5"><span class="num">03</span><span class="name">SuperSONIC</span><span class="zh">Intention tokens</span></a>
+                  <a class="orbit-node orbit-node--4" href="#/6"><span class="num">04</span><span class="name">DexTutor</span><span class="zh">Frozen checks</span></a>
+                  <a class="orbit-node orbit-node--5" href="#/7"><span class="num">05</span><span class="name">DexForesight</span><span class="zh">Implicit foresight</span></a>
                 </div>
               </div>
             </div>
 
             <footer class="slide-foot">
-              <span class="foot-source">汇报主线：SimToolReal · Super Visual Mimic · SuperSONIC · DexTutor · DexForesight　｜　并集：PPT 提及的 SONIC、Sharpa S0、TGI、Toccata、Beyond Binary、EMR、FORM-HOI、UpMimic、RoboWrist-1k 等</span>
-              <span class="foot-num">01 / 22</span>
+              <span class="foot-source">Scope: SimToolReal · Super Visual Mimic · SuperSONIC · DexTutor · DexForesight　｜　PPT radar: SONIC, Sharpa S0, TGI, Toccata, Beyond Binary, EMR, FORM-HOI, UpMimic, RoboWrist-1k</span>
+              <span class="foot-num">01 / 13</span>
             </footer>
           </section>
 
-          <!-- 02 · 一张地图 -->
-          <section class="slide accent-teal" id="slide-2" data-slide="2" data-title="五篇工作，五个瓶颈，同一个问题" data-group="开场" data-time="0:45–2:00" data-watermark="MAP" aria-label="五篇工作，五个瓶颈，同一个问题" aria-hidden="true" inert>
+          <!-- 02 · Five papers in one view -->
+          <section class="slide accent-teal" id="slide-2" data-slide="2" data-title="Five papers, five scalable ideas" data-group="Opening" data-time="0:40–2:00" data-watermark="MAP" aria-label="Five papers, five scalable ideas" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">00</span><span class="eyebrow-rule"></span><span>THROUGH-LINE · 阅读地图</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">五篇工作，五个瓶颈，<span class="accent-text">同一个问题</span></h2>
-              <p class="lead reveal d2">它们不是五种“更强的端到端模型”，而是五种把稀缺资源变成可扩展能力的系统设计。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">00</span><span class="eyebrow-rule"></span><span>THE BIG PICTURE</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">Five papers, <span class="accent-text">five scalable ideas</span></h2>
+              <p class="lead reveal d2">Each work enlarges a different scarce resource. The shared move: change the interface before scaling the model.</p>
             </header>
             <div class="slide-body">
-              <div class="thesis-line reveal d2"><strong>可扩展具身智能</strong><span class="op">=</span>更好的中间表示<span class="op">×</span>更便宜的监督<span class="op">×</span>更稳的物理接地</div>
+              <div class="thesis-line reveal d2"><strong>Scalable embodied AI</strong><span class="op">=</span>better abstractions<span class="op">×</span>cheaper supervision<span class="op">×</span>firmer physical grounding</div>
               <div class="paper-cards">
-                <article class="paper-card reveal d3">
+                <article class="paper-card idea-card reveal d3">
                   <div class="paper-card-top"><span class="paper-card-index">01 / SIM-TO-REAL RL</span><span class="paper-card-glyph"></span></div>
                   <h3 class="paper-card-title">SimToolReal</h3>
                   <p class="paper-card-sub">RSS 2026 · arXiv:2602.16863</p>
-                  <p class="paper-card-scarce"><span class="label">SCARCE</span>每件工具、每个任务都要建模与调奖励</p>
-                  <span class="paper-card-move">物体目标位姿 = 通用任务接口</span>
-                  <div class="paper-card-bottom">程序化工具 + 目标条件 RL<br>→ 零样本真实工具操作</div>
+                  <p class="idea-kicker">Goal poses</p>
+                  <p class="idea-desc">One policy moves any tool to any goal pose.</p>
+                  <div class="idea-metric"><strong>120</strong><span>real rollouts · 24 tasks</span></div>
                 </article>
-                <article class="paper-card reveal d4">
+                <article class="paper-card idea-card reveal d4">
                   <div class="paper-card-top"><span class="paper-card-index">02 / MODEL-BASED RL</span><span class="paper-card-glyph"></span></div>
                   <h3 class="paper-card-title">Super Visual<br>Mimic</h3>
-                  <p class="paper-card-sub">arXiv:2612.23596 · 2026.12</p>
-                  <p class="paper-card-scarce"><span class="label">SCARCE</span>学会感知式全身控制，算力太贵</p>
-                  <span class="paper-card-move">可微世界模型 + 地形探针</span>
-                  <div class="paper-card-bottom">单阶段联合训练<br>→ 数小时学会跑酷策略</div>
+                  <p class="paper-card-sub">arXiv:2612.23596 · Dec 2026</p>
+                  <p class="idea-kicker">Differentiable imagination</p>
+                  <p class="idea-desc">Learn the robot in a model; practise inside it.</p>
+                  <div class="idea-metric"><strong>&lt;2 GPU·h</strong><span>vs PHP’s 41 GPU·h</span></div>
                 </article>
-                <article class="paper-card reveal d5">
+                <article class="paper-card idea-card reveal d5">
                   <div class="paper-card-top"><span class="paper-card-index">03 / HIERARCHICAL SYSTEM</span><span class="paper-card-glyph"></span></div>
                   <h3 class="paper-card-title">SuperSONIC</h3>
-                  <p class="paper-card-sub">NVIDIA GEAR · 技术报告</p>
-                  <p class="paper-card-scarce"><span class="label">SCARCE</span>语义指令到全身控制，难以接起来</p>
-                  <span class="paper-card-move">S2 → S1 → S0 + 意图 token</span>
-                  <div class="paper-card-bottom">分层系统 + 数据/算力规模<br>→ 真实长时程 loco-manipulation</div>
+                  <p class="paper-card-sub">NVIDIA GEAR · tech report</p>
+                  <p class="idea-kicker">Tiered tokens</p>
+                  <p class="idea-desc">Language → motion + intention → 50 Hz body control.</p>
+                  <div class="idea-metric"><strong>94%</strong><span>tabletop pickup · 100 objects</span></div>
                 </article>
-                <article class="paper-card reveal d6">
+                <article class="paper-card idea-card reveal d6">
                   <div class="paper-card-top"><span class="paper-card-index">04 / AGENTIC SUPERVISION</span><span class="paper-card-glyph"></span></div>
                   <h3 class="paper-card-title">DexTutor</h3>
-                  <p class="paper-card-sub">项目报告 · 2026.12.19</p>
-                  <p class="paper-card-scarce"><span class="label">SCARCE</span>灵巧演示稀缺，成功标准难写</p>
-                  <span class="paper-card-move">可执行、先冻结的 success check</span>
-                  <div class="paper-card-bottom">coding agent 当老师<br>→ VLA 模仿 + PPO 超越教师</div>
+                  <p class="paper-card-sub">Project report · Dec 2026</p>
+                  <p class="idea-kicker">Frozen checks</p>
+                  <p class="idea-desc">Coding agents write the scorer first, then the teacher.</p>
+                  <div class="idea-metric"><strong>58 vs 40</strong><span>tasks solved · agent vs teleop</span></div>
                 </article>
-                <article class="paper-card reveal d7">
+                <article class="paper-card idea-card reveal d7">
                   <div class="paper-card-top"><span class="paper-card-index">05 / WORLD-ACTION MODEL</span><span class="paper-card-glyph"></span></div>
                   <h3 class="paper-card-title">DexForesight</h3>
-                  <p class="paper-card-sub">arXiv:2611.11166v2 · 2026.11</p>
-                  <p class="paper-card-scarce"><span class="label">SCARCE</span>3D 预见昂贵，部署不能靠深度或世界模型</p>
-                  <span class="paper-card-move">policy query ↔ world query 对齐</span>
-                  <div class="paper-card-bottom">隐式空间预见<br>→ 推理只留下 RGB 策略</div>
+                  <p class="paper-card-sub">arXiv:2611.11166 · Nov 2026</p>
+                  <p class="idea-kicker">Implicit foresight</p>
+                  <p class="idea-desc">Distil a world model into policy queries — then drop it.</p>
+                  <div class="idea-metric"><strong>60.5%</strong><span>sim success · from 49.4%</span></div>
                 </article>
               </div>
-              <div class="bottom-note reveal d8"><span class="note-mark" aria-hidden="true">→</span><div>共同的答案不是“更大的端到端模型”，而是<strong>把稀缺资源放到正确的接口上</strong>：更好的抽象，更便宜的监督，更稳的物理接地。</div></div>
+              <div class="bottom-note reveal d8"><span class="note-mark" aria-hidden="true">→</span><div><strong>One argument across five papers:</strong> abstraction, imagination, hierarchy, verification, foresight. The model is only one part of the system.</div></div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">概念整合：作者根据五篇论文 / 项目页归纳；证据与边界见后续单篇页。</span>
-              <span class="foot-num">02 / 22</span>
+              <span class="foot-source">Synthesis of the five primary papers; exact sources and numbers appear on the relevant slides and in README.</span>
+              <span class="foot-num">02 / 13</span>
             </footer>
           </section>
 
-          <!-- 03 · 系统栈 -->
-          <section class="slide accent-blue" id="slide-3" data-slide="3" data-title="分层看：慢的语义，中的策略，快的接触" data-group="01 · 领域坐标" data-time="2:00–3:15" data-watermark="STACK" aria-label="分层看：慢的语义，中的策略，快的接触" aria-hidden="true" inert>
+          <!-- 03 · SimToolReal -->
+          <section class="slide accent-teal" id="slide-3" data-slide="3" data-title="SimToolReal: one policy, any tool goal" data-group="01 · Five papers" data-time="2:00–4:05" data-watermark="TR" aria-label="SimToolReal: one policy, any tool goal" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">01</span><span class="eyebrow-rule"></span><span>FIELD MAP · 系统栈</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">慢的语义，中的策略，<span class="accent-text">快的接触</span></h2>
-              <p class="lead reveal d2">把工作放回具身智能系统栈：越往上越依赖语义与数据规模，越往下越依赖高频反馈与物理正确性。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-60-40">
-                <div class="stack-map">
-                  <div class="layer reveal d2">
-                    <div class="layer-tag">S2</div>
-                    <div class="layer-name"><strong>认知 / 规划</strong><span>语义 · 任务分解 · 目标</span></div>
-                    <div class="layer-content">
-                      <p class="leadline">把一句话 / 一个目标拆成可执行的技能与目标点。</p>
-                      <span class="chip chip--gold"><span class="dot"></span>SuperSONIC · Astra / Skydive</span>
-                      <span class="chip chip--gold"><span class="dot"></span>VLM / 语言规划</span>
-                      <span class="chip chip--gold"><span class="dot"></span>DexTutor（离线编码智能体）</span>
-                    </div>
-                    <div class="layer-freq"><strong>~1 Hz 级</strong><span>慢思考 · 任务节奏</span></div>
-                    <span class="layer-link" aria-hidden="true">↓</span>
-                  </div>
-
-                  <div class="layer layer--s1 reveal d3">
-                    <div class="layer-tag">S1</div>
-                    <div class="layer-name"><strong>策略 / 世界模型</strong><span>感知 → 动作 · 短时预测</span></div>
-                    <div class="layer-content">
-                      <p class="leadline">把感知压成下一步动作，或在“想象”里预测后果。</p>
-                      <span class="chip chip--blue"><span class="dot"></span>SimToolReal</span>
-                      <span class="chip chip--blue"><span class="dot"></span>Super Visual Mimic</span>
-                      <span class="chip chip--blue"><span class="dot"></span>SuperSONIC S1</span>
-                      <span class="chip chip--blue"><span class="dot"></span>DexForesight</span>
-                      <span class="chip chip--blue"><span class="dot"></span>Toccata</span>
-                      <span class="chip chip--blue"><span class="dot"></span>TGI / 3D TGI</span>
-                    </div>
-                    <div class="layer-freq"><strong>5–50 Hz</strong><span>策略推理 / 预测</span></div>
-                    <span class="layer-link" aria-hidden="true">↓</span>
-                  </div>
-
-                  <div class="layer layer--s0 reveal d4">
-                    <div class="layer-tag">S0</div>
-                    <div class="layer-name"><strong>控制 / 接触</strong><span>平衡 · 关节目标 · 反射</span></div>
-                    <div class="layer-content">
-                      <p class="leadline">守住身体与接触边界：把目标变成 50 Hz 的关节指令。</p>
-                      <span class="chip chip--teal"><span class="dot"></span>SuperSONIC S0 · 29 DoF</span>
-                      <span class="chip chip--teal"><span class="dot"></span>Sharpa S0 · 触觉交互脑</span>
-                      <span class="chip chip--teal"><span class="dot"></span>Beyond Binary · CoP 触觉</span>
-                    </div>
-                    <div class="layer-freq"><strong>50–100+ Hz</strong><span>全身 / 接触闭环</span></div>
-                  </div>
-                </div>
-
-                <div class="side-notes">
-                  <div class="rule-card reveal d3">
-                    <span class="rule-num">01</span>
-                    <h3>同一篇工作可以跨层</h3>
-                    <p>SuperSONIC 同时包含 S2 / S1 / S0；SimToolReal 虽以 S1 策略为主体，真实部署还依赖 FoundationPose 的 30 Hz 目标跟踪。</p>
-                  </div>
-                  <div class="rule-card reveal d4">
-                    <span class="rule-num">02</span>
-                    <h3>分层 ≠ 模块越多越好</h3>
-                    <p>分层是为了让不同时间尺度使用不同的表示与学习信号。真正关键的是<strong>层间传什么</strong>：目标点、intention token、奖励检查，还是潜在表征。</p>
-                  </div>
-                  <div class="rule-card reveal d5">
-                    <span class="rule-num">03</span>
-                    <h3>这是分析框架，不是作者原话</h3>
-                    <p>把工作放在同一栈上，是为了比较“接口”；不是宣称所有系统都应按 S2 / S1 / S0 实现。</p>
-                  </div>
-                  <div class="callout reveal d6"><span class="callout-kicker">PPT THREAD A</span>接下来的 <strong>Radar A</strong> 会沿着这张图，看 SONIC → SuperSONIC 与 Sharpa S0 的分工。</div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">概念框架：作者整合；频率口径来自 SuperSONIC 项目页（S0 50 Hz）、Sharpa CraftNet 公开资料（S0 ≈100 Hz）与各论文。</span>
-              <span class="foot-num">03 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 04 · SimToolReal 方法 -->
-          <section class="slide accent-teal" id="slide-4" data-slide="4" data-title="SimToolReal：把工具使用压成一个目标位姿问题" data-group="02 · 五篇精读" data-time="3:15–5:00" data-watermark="TR" aria-label="SimToolReal：把工具使用压成一个目标位姿问题" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">02</span><span class="eyebrow-rule"></span><span>PAPER 01 · SIM-TO-REAL RL</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">SimToolReal：把工具使用压成<span class="accent-text">一个目标位姿问题</span></h2>
-              <p class="lead reveal d2">少量关键状态 + 一个通用目标，替代 per-object / per-task 的建模与奖励工程。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">01</span><span class="eyebrow-rule"></span><span>SIM-TO-REAL RL</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">SimToolReal: <span class="accent-text">one policy, any tool goal</span></h2>
+              <p class="lead reveal d2">Reach random tool poses in simulation; follow human-video goals in the real world.</p>
             </header>
             <div class="slide-body">
               <div class="cols-55-45">
                 <div class="stack-gap">
                   <div class="insight-block reveal d2">
-                    <span class="label">CORE INSIGHT · 物体中心视角</span>
-                    <p>工具使用的技能核心是<strong>稳定抓取、手内重定向、接触中保持</strong>；它们可以由同一个“把物体送到目标位姿”的策略覆盖。</p>
+                    <span class="label">CORE IDEA · OBJECT-CENTRIC RL</span>
+                    <p>Treat tool use as a goal-reaching problem: <strong>move the tool to the next goal pose</strong>.</p>
                   </div>
-
                   <div class="formula-panel reveal d3">
                     <span class="label">GOAL-CONDITIONED POLICY</span>
                     <div class="formula">π<sub>θ</sub>(a<sub>t</sub> | s<sub>t</sub>, o<sub>t</sub>, φ, g<sub>t</sub>)</div>
-                    <div class="formula formula--sm" style="display:block;margin-top:5px;">o<sub>t</sub> ∈ SE(3) 当前物体位姿　·　φ 粗粒度抓取框　·　g<sub>t</sub> 目标位姿</div>
-                    <div class="formula" style="display:block;margin-top:7px;">r = r<sub>smooth</sub> + r<sub>grasp</sub> + 1[grasped] · r<sub>goal</sub></div>
-                    <div class="formula formula--sm" style="display:block;margin-top:4px;">d(o<sub>t</sub>, g) = max<sub>i</sub> ‖o<sub>t,i</sub> − g<sub>i</sub>‖　（4 个局部系关键点）</div>
+                    <div class="formula formula--sm" style="display:block;margin-top:5px;">o<sub>t</sub> ∈ SE(3)　·　φ coarse grasp box　·　g<sub>t</sub> goal pose</div>
                   </div>
-
                   <div class="card card--tight card--flat reveal d4">
                     <ul class="bullets bullets--tight">
-                      <li><strong>训练：</strong>程序化生成 handle + head 的几何、质量与随机目标位姿；单一策略用 SAPG（PPO 变体）学习，<strong>不用真人演示或任务专属奖励</strong>。</li>
-                      <li><strong>部署：</strong>人类 RGB-D 视频 → SAM 3D/2D + FoundationPose → 6D 目标轨迹（3 Hz 下采样）；策略以 30 Hz 闭环跟踪。</li>
-                      <li><strong>迁移：</strong>物体侧只喂位姿 + 抓取框（另有本体感觉、目标和历史），主动绕开视觉 sim-to-real gap；再加域随机化与 asymmetric critic。</li>
+                      <li><strong>Train:</strong> procedural handle + head primitives; random goals; <em>no teleop demos</em>.</li>
+                      <li><strong>Deploy:</strong> human RGB-D video → 6-D goal trajectory; 30 Hz pose tracking.</li>
+                      <li><strong>Inputs:</strong> object pose + grasp box + proprio; <em>no tactile modality</em>.</li>
                     </ul>
                   </div>
                 </div>
 
-                <div class="media-side">
-                  <figure class="media media--16x9 reveal d3">
-                    <span class="media-badge">REAL-ROBOT ROLLOUTS · 1× SPEED</span>
-                    <video muted loop playsinline preload="none" poster="assets/images/posters/simtoolreal-teaser.jpg" width="1280" height="720" aria-label="SimToolReal 真实机器人使用刷子、锅铲、螺丝刀等工具的多画面演示；静音循环。">
-                      <source src="assets/videos/simtoolreal-teaser.mp4" type="video/mp4">
-                      你的浏览器不能播放这个视频。
-                    </video>
-                    <span class="play-note">点击暂停 / 继续</span>
-                  </figure>
-                  <div class="media-caption reveal d5"><span><span class="fig">FIG. 01</span>　单一策略在未见过的真实工具与任务序列上零样本执行。</span><span>官方项目视频 · 1×</span></div>
-                  <div class="caption-row reveal d6">
-                    <span class="tag">RSS 2026</span>
-                    <span class="tag tag--neutral">Stanford · Cornell</span>
-                    <span class="tag tag--neutral">arXiv:2602.16863v3</span>
-                  </div>
-                  <div class="callout reveal d7"><span class="callout-kicker">WHY IT TRANSFERS</span>把“工具类别”换成“<strong>物体位姿 + 粗糙抓取区域</strong>”：同一份策略空间覆盖多种形状，抓取与重定向能力从随机目标中自然涌现。</div>
-                  <div class="formula-box reveal d8"><div class="formula formula--sm">目标位姿轨迹由 human video 提供；<span class="rm">测试时无须为新工具再训练。</span></div></div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：Kedia, Lum, Bohg &amp; Liu, <em>SimToolReal</em>, RSS 2026，<a href="https://arxiv.org/abs/2602.16863" target="_blank" rel="noopener">arXiv:2602.16863</a>；方法见 §III；视频来自 <a href="https://simtoolreal.github.io/" target="_blank" rel="noopener">simtoolreal.github.io</a>。</span>
-              <span class="foot-num">04 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 05 · SimToolReal 证据与边界 -->
-          <section class="slide accent-teal" id="slide-5" data-slide="5" data-title="SimToolReal：零样本很强，但最后的接触仍不稳" data-group="02 · 五篇精读" data-time="5:00–6:40" data-watermark="TR" aria-label="SimToolReal：零样本很强，但最后的接触仍不稳" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">02</span><span class="eyebrow-rule"></span><span>PAPER 01 · EVIDENCE &amp; BOUNDARY</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">SimToolReal：零样本很强，但<span class="accent-text">“最后的接触”仍不稳</span></h2>
-              <p class="lead reveal d2">论文自己给出的失败解剖，比成功率更接近真实部署。PPT 又从这里推到了下一层：触觉。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-60-40">
                 <div class="stack-gap">
-                  <div class="stat-grid reveal d2">
-                    <div class="stat"><span class="stat-num">+37%</span><span class="stat-label">相对重定向 / 固定抓取的任务进度提升</span><span class="stat-note">DexToolBench · task progress</span></div>
-                    <div class="stat"><span class="stat-num">120</span><span class="stat-label">真实世界 rollout</span><span class="stat-note">24 tasks · 12 objects · 6 categories</span></div>
-                    <div class="stat"><span class="stat-num">30 <small style="font-size:20px;letter-spacing:0">Hz</small></span><span class="stat-label">FoundationPose 物体位姿更新</span><span class="stat-note">目标轨迹按 3 Hz 下采样</span></div>
-                    <div class="stat"><span class="stat-num">78.2%</span><span class="stat-label">PPT 将失败归因于“Zero Tactile”</span><span class="stat-note">43.7% + 34.5% 的可检验线索</span></div>
+                  <div class="stat-grid stat-grid--3 reveal d2">
+                    <div class="stat"><span class="stat-num">+37%</span><span class="stat-label">task progress</span><span class="stat-note">vs retargeting / fixed-grasp baselines</span></div>
+                    <div class="stat"><span class="stat-num">120</span><span class="stat-label">real rollouts</span><span class="stat-note">24 tasks · 12 objects · 6 categories</span></div>
+                    <div class="stat"><span class="stat-num">30 <small style="font-size:19px;letter-spacing:0">Hz</small></span><span class="stat-label">pose tracking</span><span class="stat-note">FoundationPose at deployment</span></div>
                   </div>
 
                   <div class="bar-chart reveal d3">
-                    <div class="bar-chart-head"><span class="bar-chart-title">真实部署失败类型构成</span><span class="bar-chart-note">论文 §IV-A · failure analysis</span></div>
-                    <div class="bar-row" style="--bar-rgb: var(--coral-rgb)"><span>遮挡 / 位姿跟踪丢失</span><span class="bar-track"><span class="bar-fill" style="--w:43.7%"></span></span><span class="bar-value">43.7%</span></div>
-                    <div class="bar-row" style="--bar-rgb: var(--coral-rgb)"><span>重工具掉落</span><span class="bar-track"><span class="bar-fill" style="--w:34.5%"></span></span><span class="bar-value">34.5%</span></div>
-                    <div class="bar-row" style="--bar-rgb: var(--blue-rgb)"><span>手内重定向未完成</span><span class="bar-track"><span class="bar-fill" style="--w:18.2%"></span></span><span class="bar-value">18.2%</span></div>
-                    <div class="bar-row" style="--bar-rgb: var(--gold-rgb)"><span>抓取失败</span><span class="bar-track"><span class="bar-fill" style="--w:3.6%"></span></span><span class="bar-value">3.6%</span></div>
+                    <div class="bar-chart-head"><span class="bar-chart-title">Why do real rollouts fail?</span><span class="bar-chart-note">120 rollouts · failure analysis</span></div>
+                    <div class="bar-row" style="--bar-rgb:var(--coral-rgb);grid-template-columns:300px 1fr 64px;font-size:20px"><span>Pose tracking lost</span><span class="bar-track"><span class="bar-fill" style="--w:43.7%"></span></span><span class="bar-value">43.7%</span></div>
+                    <div class="bar-row" style="--bar-rgb:var(--coral-rgb);grid-template-columns:300px 1fr 64px;font-size:20px"><span>Tool dropped</span><span class="bar-track"><span class="bar-fill" style="--w:34.5%"></span></span><span class="bar-value">34.5%</span></div>
+                    <div class="bar-row" style="--bar-rgb:var(--blue-rgb);grid-template-columns:300px 1fr 64px;font-size:20px"><span>In-hand rotation</span><span class="bar-track"><span class="bar-fill" style="--w:18.2%"></span></span><span class="bar-value">18.2%</span></div>
+                    <div class="bar-row" style="--bar-rgb:var(--gold-rgb);grid-template-columns:300px 1fr 64px;font-size:20px"><span>Grasp failed</span><span class="bar-track"><span class="bar-fill" style="--w:3.6%"></span></span><span class="bar-value">3.6%</span></div>
                   </div>
 
                   <div class="failure-summary reveal d4">
-                    <div class="failure-brace"><strong>78.2%</strong><span>PPT 标注<br>Zero Tactile</span></div>
-                    <div class="callout callout--warn"><span class="callout-kicker">把相关性读成因果之前</span>更准确的读法是：<strong>43.7% 位姿跟踪丢失 + 34.5% 掉落</strong>。论文主策略的输入是本体感觉、物体位姿、抓取框、目标位姿——<strong>没有触觉</strong>。因此这是一个可检验假设：在底层加入高频接触反馈，能否减少掉落与跟踪丢失？</div>
+                    <div class="failure-brace"><strong>78.2%</strong><span>pose loss<br>+ drops</span></div>
+                    <div class="callout callout--warn" style="font-size:20px"><span class="callout-kicker">READ THE CHART</span><strong>Pose tracking and drops dominate.</strong> The PPT calls this “zero tactile”; the paper reports correlation — not a tactile ablation.</div>
                   </div>
-                </div>
-
-                <div class="s0-panel reveal d3">
-                  <span class="kicker">PPT EXTENSION · SHARPA S0</span>
-                  <h3 class="card-title" style="font-size:31px">S2 VLM → S0 触觉：<br>语义意图 + 局部滑移反射</h3>
-                  <p class="card-text">PPT 用“小脑 / 脊髓反射”作类比：上层低频决定<strong>做什么</strong>，底层高频处理<strong>怎么不滑</strong>。</p>
-                  <div class="reflex-chain">
-                    <div class="reflex-node"><strong>S2 · VLM</strong><span>语义意图<br>&lt; 5 Hz（PPT 口径）</span></div>
-                    <div class="reflex-arrow">↓　semantic intent</div>
-                    <div class="reflex-node"><strong>S0 · Tactile</strong><span>局部 slip reflex<br>PPT: kHz　/　公开资料: ≈100 Hz</span></div>
-                  </div>
-                  <div class="callout callout--warn" style="font-size:20px;padding:14px 17px 14px 20px;"><span class="callout-kicker">口径校正</span>Sharpa 的公开资料把 CraftNet S0 描述为约 <strong>100 Hz</strong> 的触觉交互模型，并非 kHz。PPT 的“kHz”更像是对“高频传感 / 反射”的修辞，暂不能当作实测控制频率。</div>
-                  <p class="small" style="margin:13px 0 0;color:var(--ink-2)">SimToolReal 的硬件确实是 Sharpa Wave 手；但 <strong>S0 / CraftNet 是 Sharpa 的另一套分层系统</strong>，不是该论文策略的组件。把两者合起来，是报告提出的下一步，不是论文的消融结果。</p>
-                  <div class="tag-row" style="margin-top:12px"><span class="tag">Sharpa CraftNet</span><span class="tag tag--neutral">公开口径 ≈100 Hz</span></div>
+                  <div class="caption-row reveal d5"><span class="tag">RSS 2026</span><span class="tag tag--neutral">arXiv:2602.16863v3</span></div>
                 </div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：SimToolReal <a href="https://arxiv.org/abs/2602.16863" target="_blank" rel="noopener">arXiv:2602.16863v3</a> §IV-A / §IV-B；Sharpa CraftNet 公开资料（S0 ≈100 Hz）。PPT 注释为报告口径，不等同于论文结论。</span>
-              <span class="foot-num">05 / 22</span>
+              <span class="foot-source">Kedia, Lum, Bohg &amp; Liu, <em>SimToolReal</em>, RSS 2026, <a href="https://arxiv.org/abs/2602.16863" target="_blank" rel="noopener">arXiv:2602.16863v3</a> §III–IV · project: <a href="https://simtoolreal.github.io/" target="_blank" rel="noopener">simtoolreal.github.io</a>.</span>
+              <span class="foot-num">03 / 13</span>
             </footer>
           </section>
 
-          <!-- 06 · Super Visual Mimic 方法 -->
-          <section class="slide accent-blue" id="slide-6" data-slide="6" data-title="Super Visual Mimic：把练习搬进可微世界模型" data-group="02 · 五篇精读" data-time="6:40–8:20" data-watermark="WM" aria-label="Super Visual Mimic：把练习搬进可微世界模型" aria-hidden="true" inert>
+          <!-- 04 · Super Visual Mimic -->
+          <section class="slide accent-blue" id="slide-4" data-slide="4" data-title="Super Visual Mimic: practise inside a world model" data-group="01 · Five papers" data-time="4:05–6:20" data-watermark="WM" aria-label="Super Visual Mimic: practise inside a world model" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PAPER 02 · MODEL-BASED RL</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">Super Visual Mimic：把「练习」搬进<span class="accent-text">可微世界模型</span></h2>
-              <p class="lead reveal d2">单阶段联合训练：motion tracker 教动作，visual policy 学感知，共享同一个 motor decoder。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-45-55">
-                <div class="stack-gap">
-                  <figure class="media media--16x9 reveal d2">
-                    <img src="assets/images/svm_method.webp" width="1440" height="810" alt="Super Visual Mimic 方法图：视觉与运动追踪两组各 2,048 个仿真环境，共享运动解码器，参考动作以橙色轮廓显示。">
-                  </figure>
-                  <div class="media-caption reveal d3"><span><span class="fig">FIG. 02</span>　官方方法图：视觉组与 motion tracker 组各 2,048 个并行环境。</span><span>来自项目页</span></div>
-                  <div class="callout reveal d4"><span class="callout-kicker">DEPLOYMENT</span>部署时只留下 <strong>visual encoder + motor decoder</strong>：不需要参考动作，也不需要 tracker 或世界模型。</div>
-                  <div class="caption-row reveal d5">
-                    <span class="tag">arXiv:2612.23596v1</span>
-                    <span class="tag tag--neutral">Yale · MIT · UCSD · Sydney</span>
-                    <span class="tag tag--neutral">2026.12.15</span>
-                  </div>
-                </div>
-
-                <div class="stack-gap">
-                  <div class="loop-diagram reveal d2">
-                    <div class="loop-stage">
-                      <span class="stage-index">STEP 01 / COLLECT</span>
-                      <h3>在仿真里采集</h3>
-                      <p>视觉组看深度图 + 方向指令 + 本体；追踪组看参考动作。两组各 2,048 个机器人，共享 motor decoder。</p>
-                    </div>
-                    <div class="loop-arrow" aria-hidden="true">→</div>
-                    <div class="loop-stage loop-stage--2">
-                      <span class="stage-index">STEP 02 / FIT</span>
-                      <h3>拟合地形感知 WM</h3>
-                      <p><span class="formula formula--sm">f<sub>ω</sub>(s<sub>t</sub>, a<sub>t</sub>, ξ, φ(s<sub>t</sub>)) → ŝ<sub>t+1</sub></span>。φ(s) 来自 48 个身体探针：有符号距离 + 根坐标系法向。</p>
-                    </div>
-                    <div class="loop-arrow" aria-hidden="true">→</div>
-                    <div class="loop-stage loop-stage--3">
-                      <span class="stage-index">STEP 03 / IMAGINE</span>
-                      <h3>在想象中优化</h3>
-                      <p>WM 里 rollout H 步；奖励追踪参考动作。深度图由想象状态渲染，但 <strong>stop-gradient</strong>：梯度只穿过动力学，不穿过渲染器。</p>
-                    </div>
-                  </div>
-
-                  <div class="formula-panel reveal d3">
-                    <span class="label">TWO OBJECTIVES · 一个用于对齐，一个用于变强</span>
-                    <div class="formula formula--sm">L<sub>align</sub> = β Σ<sub>t</sub> ‖z<sup>v</sup><sub>t</sub> − sg(z<sup>m</sup><sub>t</sub>)‖² / d</div>
-                    <div class="formula formula--sm">J(θ) = E[ Σ<sub>t=0</sub><sup>H−1</sup> γ<sup>t</sup> S<sub>t</sub> r(ŝ<sub>t+1</sub>, a<sub>t</sub>) + γ<sup>H</sup> S<sub>H</sub> V<sub>ψ</sub>(ŝ<sub>H</sub>) ]</div>
-                  </div>
-
-                  <div class="encoder-pair reveal d4">
-                    <div class="encoder-box"><strong>运动编码器 · privileged</strong><span class="formula formula--sm">z<sup>m</sup><sub>t</sub> = tanh(E<sup>m</sup><sub>θ</sub>(g<sub>t</sub>))</span><br>只看参考动作，用作对齐目标。</div>
-                    <div class="encoder-box"><strong>视觉编码器 · deployable</strong><span class="formula formula--sm">z<sup>v</sup><sub>t</sub> = tanh(E<sup>v</sup><sub>θ</sub>(I<sub>t</sub>, c<sub>t</sub>, h<sub>t</sub>))</span><br>看深度图、方向指令、本体历史。</div>
-                  </div>
-
-                  <div class="single-stage-band reveal d5"><strong>单阶段联合训练</strong><span>不是先训专家再蒸馏：从零开始，两条分支一起优化；latent alignment 只更新视觉编码器，用来稳定训练。</span></div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：Liu et al., <em>Super Visual Mimic</em>, <a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">arXiv:2612.23596v1</a> §3（Eq. 1–7）；方法图来自 <a href="https://supervisualmimic.github.io/" target="_blank" rel="noopener">supervisualmimic.github.io</a>。</span>
-              <span class="foot-num">06 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 07 · Super Visual Mimic 证据 -->
-          <section class="slide accent-blue" id="slide-7" data-slide="7" data-title="Super Visual Mimic：效率来自结构，而不是更小的模型" data-group="02 · 五篇精读" data-time="8:20–9:55" data-watermark="WM" aria-label="Super Visual Mimic：效率来自结构，而不是更小的模型" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PAPER 02 · EFFICIENCY &amp; GEOMETRY</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">Super Visual Mimic：效率来自结构，<span class="accent-text">而不是更小的模型</span></h2>
-              <p class="lead reveal d2">世界模型只学机器人的动力学；地形几何是查询得到的，不是生成出来的。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-55-45">
-                <div class="stack-gap">
-                  <div class="stat-grid reveal d2">
-                    <div class="stat"><span class="stat-num">&lt;2 <small style="font-size:20px;letter-spacing:0">GPU·h</small></span><span class="stat-label">在 parkour 上超过 PHP 的 41 GPU·h</span><span class="stat-note"> teachers + students 都计入</span></div>
-                    <div class="stat"><span class="stat-num">7 <small style="font-size:20px;letter-spacing:0">h</small></span><span class="stat-label">单 GPU 学成通用深度控制策略</span><span class="stat-note">16 obstacle skills · 1 policy</span></div>
-                    <div class="stat"><span class="stat-num">82.0%</span><span class="stat-label">99 个未见障碍组合课程的完整通过率</span><span class="stat-note">unseen pairs · 3 seeds</span></div>
-                    <div class="stat"><span class="stat-num">48</span><span class="stat-label">分布身体碰撞体上的地形探针</span><span class="stat-note">signed distance + normal</span></div>
-                  </div>
-
-                  <div class="ablation reveal d3">
-                    <div class="ablation-title">地形输入消融 <span>course score / 185 · 3 seeds</span></div>
-                    <div class="ablation-row"><span>48 个身体中心探针</span><span class="ablation-track"><span class="ablation-fill" style="--w:90.1%;--ar:var(--teal-rgb)"></span></span><span class="val" style="--ar:var(--teal-rgb)">166.7</span></div>
-                    <div class="ablation-row"><span>高度图 height map</span><span class="ablation-track"><span class="ablation-fill" style="--w:84.2%;--ar:var(--blue-rgb)"></span></span><span class="val" style="--ar:var(--blue-rgb)">155.8</span></div>
-                    <div class="ablation-row"><span>不使用地形输入</span><span class="ablation-track"><span class="ablation-fill" style="--w:36.2%;--ar:var(--coral-rgb)"></span></span><span class="val" style="--ar:var(--coral-rgb)">67.0</span></div>
-                  </div>
-
-                  <div class="callout reveal d4"><span class="callout-kicker">WHY GEOMETRY HELPS</span>探针把“离表面多远、表面朝哪”按<strong>机器人自身碰撞几何</strong>对齐，所以它能预测手撑、膝碰、翻越时的接触。换地形只是换查询，不重学动力学。</div>
-
-                  <div class="card card--tight card--flat reveal d5">
-                    <ul class="bullets bullets--tight">
-                      <li><strong>联合训练的好处：</strong>到相同 150/185 分数，联合训练 5.0 GPU·h，视觉单独 8.3 GPU·h（约 1.7×）；有一半机器人不需要渲染深度图。</li>
-                      <li><strong>还有什么没验证：</strong>主要指标来自仿真；项目页的硬件片段是展示，并未给出真实硬件总体成功率。</li>
-                    </ul>
-                  </div>
-                </div>
-
-                <div class="media-side">
-                  <figure class="media media--16x9 reveal d3">
-                    <span class="media-badge">REAL G1 · HARDWARE DEMO</span>
-                    <video muted loop playsinline preload="none" poster="assets/images/posters/svm-dash.jpg" width="1440" height="810" aria-label="真实 Unitree G1 机器人助跑并 dash vault 跃过箱体的硬件展示；静音循环。">
-                      <source src="assets/videos/svm-dash.mp4" type="video/mp4">
-                      你的浏览器不能播放这个视频。
-                    </video>
-                    <span class="play-note">点击暂停 / 继续</span>
-                  </figure>
-                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 03</span>　dash vault over a 76 cm box：官方真实机器人展示。</span><span>硬件团队：MIT SPARK / REALM</span></div>
-                  <div class="card card--tight card--flat reveal d5">
-                    <ul class="bullets bullets--tight">
-                      <li><strong>策略输入：</strong>87 × 58 深度图（50 Hz）+ 关节反馈 + 方向指令；部署不需要 reference clip、tracker 或 WM。</li>
-                      <li><strong>泛化范围：</strong>新的障碍组合与未见地形；同一 checkpoint 零样本迁到 MuJoCo / Genesis / Isaac Sim。</li>
-                      <li><strong>边界：</strong>这些仍是仿真测试；“跨模拟器”证明了对渲染/动力学差异的鲁棒性，不等同于物理世界鲁棒性。</li>
-                    </ul>
-                  </div>
-                  <div class="caption-row reveal d6">
-                    <span class="tag">82.0% unseen pairs</span>
-                    <span class="tag tag--neutral">depth-only deployment</span>
-                    <span class="tag tag--neutral">single stage</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：<a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">Super Visual Mimic, arXiv:2612.23596v1</a> §3–4；<a href="https://supervisualmimic.github.io/" target="_blank" rel="noopener">项目页</a>（硬件展示、消融表与未见表中的数字）。</span>
-              <span class="foot-num">07 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 08 · SuperSONIC 系统 -->
-          <section class="slide accent-gold" id="slide-8" data-slide="8" data-title="SuperSONIC：用 token 把语义、运动与全身控制接起来" data-group="02 · 五篇精读" data-time="9:55–11:45" data-watermark="S1" aria-label="SuperSONIC：用 token 把语义、运动与全身控制接起来" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">04</span><span class="eyebrow-rule"></span><span>PAPER 03 · HIERARCHICAL SYSTEM</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">SuperSONIC：用 token 把语义、运动与<span class="accent-text">全身控制</span>接起来</h2>
-              <p class="lead reveal d2">一套纵向整合的系统：System 2 给意图，System 1 预测未来 1.6 秒，System 0 以 50 Hz 守住身体。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-60-40">
-                <div class="hier-stack">
-                  <div class="hier-layer reveal d2">
-                    <div class="hier-badge">S2</div>
-                    <div class="hier-main">
-                      <h3>Agentic Decider <small>Astra API · Skydive GUI · tablet click</small></h3>
-                      <p>把用户请求拆成技能与视觉目标点；TAPNext++ 在头部 / 腕部画面里跟踪该点。慢，但能重规划、换技能。</p>
-                    </div>
-                    <div class="hier-side"><strong>SLOW</strong><span>semantics →<br>skill + visual target</span></div>
-                  </div>
-                  <div class="hier-down">skill + visual target</div>
-                  <div class="hier-layer hier-layer--s1 reveal d3">
-                    <div class="hier-badge">S1</div>
-                    <div class="hier-main">
-                      <h3>Perceptive Policy <small>GR00T 2 Lightning · 2B Cosmos DiT</small></h3>
-                      <p>输入头 + 腕 RGB、语言、机器人状态；flow matching 一次规划 80 步（1.6 秒）。输出 <strong>motion token (64)</strong> + <strong>intention token (32)</strong> + gripper cmd (2)。</p>
-                    </div>
-                    <div class="hier-side"><strong>80 STEPS</strong><span>flow-matching<br>Flow-GRPO 后训练</span></div>
-                  </div>
-                  <div class="hier-down">motion + intention + grippers</div>
-                  <div class="hier-layer hier-layer--s0 reveal d4">
-                    <div class="hier-badge">S0</div>
-                    <div class="hier-main">
-                      <h3>Whole-body Controller <small>50 Hz · 29 DoF · multi-critic PPO</small></h3>
-                      <p>从 motion token + 32 维 intention token 到关节目标；在 <strong>524,288 个并行仿真</strong>里，用 <strong>256 张 GPU</strong> 学一个共享控制器。</p>
-                    </div>
-                    <div class="hier-side"><strong>50 Hz</strong><span>29 joints<br>全身平衡 + 跟踪</span></div>
-                  </div>
-                </div>
-
-                <div class="media-side">
-                  <figure class="media media--16x9 reveal d3">
-                    <img src="assets/images/supersonic_intention.jpg" width="1600" height="900" alt="SuperSONIC 的意图 token 示意：白色人形在楼梯上，绿色圆点描绘骨盆、踝部和手部的未来目标位置，并连线到机器人。">
-                  </figure>
-                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 04</span>　绿色点是 0.1 秒间隔的未来目标；motion token 描述身体怎么动，intention token 补充手 / 脚落点。</span><span>来自项目页</span></div>
-                  <div class="token-card reveal d5">
-                    <span class="label">INTENTION TOKEN · 32 D</span>
-                    <p>14 个身体部位 × 未来 10 个目标点（每 0.1 s 一个，覆盖 0–0.9 s），在<strong>当前骨盆位置 / 朝向坐标系</strong>里表达。身体漂了，脚落点仍钉在台阶上。</p>
-                  </div>
-                  <div class="callout reveal d6"><span class="callout-kicker">PPT CORE DELTA</span>SONIC 的 motion token 只编码身体运动；SuperSONIC 新增<strong>意图 token</strong> + System 2 agentic decider + System 1 感知策略。</div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：NVIDIA GEAR, <em>SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation</em>, 2026，<a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">项目页</a>（System 0/1/2、intention token、数据与模型规模）；图片来自项目页。</span>
-              <span class="foot-num">08 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 09 · SuperSONIC 证据 -->
-          <section class="slide accent-gold" id="slide-9" data-slide="9" data-title="SuperSONIC：规模与接口，换来长时程 loco-manipulation" data-group="02 · 五篇精读" data-time="11:45–13:35" data-watermark="S1" aria-label="SuperSONIC：规模与接口，换来长时程 loco-manipulation" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">04</span><span class="eyebrow-rule"></span><span>PAPER 03 · EVIDENCE &amp; CAVEATS</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">SuperSONIC：规模 + 接口，换来<span class="accent-text">长时程 loco-manipulation</span></h2>
-              <p class="lead reveal d2">工程系统的强项是“端到端能不能跑通”；难点也从“有没有策略”变成“如何评测与复现”。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-55-45">
-                <div class="stack-gap">
-                  <div class="stat-grid reveal d2">
-                    <div class="stat"><span class="stat-num">3,328 <small style="font-size:19px;letter-spacing:0">h</small></span><span class="stat-label">System 0 全身运动数据</span><span class="stat-note">1,442,473 clips · 4 task groups</span></div>
-                    <div class="stat"><span class="stat-num">10,295 <small style="font-size:19px;letter-spacing:0">h</small></span><span class="stat-label">System 1 训练数据</span><span class="stat-note">8,827.9 h sim + 1,467.5 h real</span></div>
-                    <div class="stat"><span class="stat-num">50 <small style="font-size:20px;letter-spacing:0">Hz</small></span><span class="stat-label">29-DoF 全身控制器</span><span class="stat-note">motion + intention → joint targets</span></div>
-                    <div class="stat"><span class="stat-num">524k</span><span class="stat-label">并行仿真 · 256 GPU</span><span class="stat-note">multi-critic PPO · shared controller</span></div>
-                  </div>
-
-                  <div class="card reveal d3">
-                    <div class="bar-chart-head" style="margin-bottom:7px"><span class="bar-chart-title">真实 Unitree G1：端到端能力</span><span class="bar-chart-note">100 objects / trials per task · up to 2 retries</span></div>
-                    <div class="stat-grid stat-grid--3">
-                      <div class="stat" style="box-shadow:none;background:rgba(255,255,255,.28)"><span class="stat-num stat-num--md">94%</span><span class="stat-label">桌面拾取</span><span class="stat-note">100 objects</span></div>
-                      <div class="stat" style="box-shadow:none;background:rgba(255,255,255,.28)"><span class="stat-num stat-num--md">88%</span><span class="stat-label">视觉目标放置</span><span class="stat-note">100 trials</span></div>
-                      <div class="stat" style="box-shadow:none;background:rgba(255,255,255,.28)"><span class="stat-num stat-num--md">78%</span><span class="stat-label">开门 / 柜 / 抽屉</span><span class="stat-note">105 trials</span></div>
-                    </div>
-                  </div>
-
-                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px" class="reveal d4">
-                    <div class="callout"><span class="callout-kicker">ABLATION · GLOBAL TARGETS</span>1,024 条长片段地形训练：无 global targets <strong>30.3%</strong> → 有 global targets <strong>77.3%</strong>。</div>
-                    <div class="callout callout--neutral"><span class="callout-kicker">FLOW-GRPO · SIM</span>放置 <strong>77.7 → 96.1%</strong>；拾取 <strong>82.7 → 86.8%</strong>；导航 99.1 → 99.9%。</div>
-                  </div>
-                </div>
-
-                <div class="media-side">
-                  <figure class="media media--16x9 reveal d3" style="aspect-ratio:16/7.4">
-                    <img src="assets/images/supersonic_hero.jpg" width="1200" height="630" alt="Unitree G1 人形机器人在户外庭院台阶与桌椅之间行走的真实画面。">
-                  </figure>
-                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 05</span>　G1 在真实户外环境中进行 loco-manipulation。</span><span>来自 SuperSONIC 项目页</span></div>
-                  <div class="card card--tight card--flat reveal d5">
-                    <span class="kicker" style="color:var(--gold)">HOW TO READ IT · 读法</span>
-                    <ul class="bullets bullets--tight">
-                      <li><strong>强项：</strong>把 S2 语义、S1 感知/flow matching、S0 全身控制与海量数据接成一条真实可运行链；证明统一接口可以承接不同模型。</li>
-                      <li><strong>证据等级：</strong>目前是技术报告 / 项目页披露（截至 2026-12-22 未见 arXiv 或同行评审版本）；细节、基线、失败案例外部复核有限。</li>
-                    </ul>
-                  </div>
-                  <div class="callout callout--warn reveal d6"><span class="callout-kicker">CAVEATS</span>真实结果允许最多 2 次无人工重试；“S2 的贡献”难从整个系统隔离。复现需要 3,328 h 运动 + 10,295 h 感知训练数据，以及大量 GPU——这不是普通实验室能轻松重复的 baseline。</div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：NVIDIA GEAR, <em>SuperSONIC</em>, 2026，<a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">nvlabs.github.io/SuperSONIC</a>（数据表、results、ablation 与 caveat；2026-12-22 访问）。</span>
-              <span class="foot-num">09 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 10 · DexTutor 方法 -->
-          <section class="slide accent-coral" id="slide-10" data-slide="10" data-title="DexTutor：先冻结评分标准，再让 coding agent 写出老师" data-group="02 · 五篇精读" data-time="13:35–15:25" data-watermark="CODE" aria-label="DexTutor：先冻结评分标准，再让 coding agent 写出老师" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">05</span><span class="eyebrow-rule"></span><span>PAPER 04 · AGENTIC SUPERVISION</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">DexTutor：先冻结评分标准，再让 coding agent <span class="accent-text">写出老师</span></h2>
-              <p class="lead reveal d2">把一句目标变成：场景、可执行检查、教师程序、演示数据；再用同一检查筛数据、评学生、发奖励。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-60-40">
-                <div class="stack-gap">
-                  <div class="pipeline-grid">
-                    <article class="flow-step reveal d2">
-                      <div class="step-top"><span class="step-no">01</span><span class="step-label">USER · GOAL</span></div>
-                      <h3>一句自然语言</h3>
-                      <p>例如：“把乐高砖从小碗倒进大碗。” 没有预置的专家示范或人工奖励。</p>
-                      <span class="step-tail">目标 → 全部后续监督的种子</span>
-                    </article>
-                    <article class="flow-step reveal d3">
-                      <div class="step-top"><span class="step-no">02</span><span class="step-label">SCENE BUILDER</span></div>
-                      <h3>搭场景、分布局</h3>
-                      <p>编码智能体在 Genesis 里组装资产、随机化物体布局，并划分 development / held-out layouts。</p>
-                      <span class="step-tail">simulation · randomized scenes</span>
-                    </article>
-                    <article class="flow-step reveal d4">
-                      <div class="step-top"><span class="step-no">03</span><span class="step-label">SPEC WRITER</span></div>
-                      <h3>先写检查，再冻结</h3>
-                      <p>把目标写成对模拟状态的 executable check；必须让“不动 / 空转”失败，随后在求解前冻结。</p>
-                      <span class="step-tail">reviewer 来自另一模型家族，专查捷径</span>
-                    </article>
-                    <article class="flow-step reveal d5">
-                      <div class="step-top"><span class="step-no">04</span><span class="step-label">SOLVER + REVIEWER</span></div>
-                      <h3>写出能通过检查的老师</h3>
-                      <p>教师程序读精确位姿、速度、接触力、网格几何；抓取写成逐指接触点与表面法向，由指尖 IK 放置。</p>
-                      <span class="step-tail">exact state / force / geometry</span>
-                    </article>
-                    <article class="flow-step reveal d6">
-                      <div class="step-top"><span class="step-no">05</span><span class="step-label">DEMONSTRATIONS</span></div>
-                      <h3>在每个解出的布局上采样</h3>
-                      <p>教师程序 rollout 即演示；有时 agent 要诊断 open-loop replay，过滤那些会漂移的轨迹。</p>
-                      <span class="step-tail">verified demos · 不是所有成功都可学</span>
-                    </article>
-                    <article class="flow-step reveal d7">
-                      <div class="step-top"><span class="step-no">06</span><span class="step-label">STUDENT + RL</span></div>
-                      <h3>VLA 模仿，PPO 超越</h3>
-                      <p>学生看 1 个第一视角 + 2 个腕部相机、关节状态和目标句；随后并行仿真 PPO。真机只运行学生。</p>
-                      <span class="step-tail">deploy：无 agent / simulator in loop</span>
-                    </article>
-                  </div>
-                  <div class="callout reveal d8"><span class="callout-kicker">THE REAL NOVELTY</span>关键不只是“让 agent 写代码”，而是<strong>先写可验证的 success check，并在求解前冻结</strong>：它既阻止 solver 篡改规则，也能同时做数据过滤、学生评分和 RL 奖励。</div>
-                </div>
-
-                <div class="media-side">
-                  <figure class="media media--16x9 reveal d3">
-                    <span class="media-badge">SIMULATION · TEACHER PROGRAM</span>
-                    <video muted loop playsinline preload="none" poster="assets/images/posters/dextutor-coin.jpg" width="640" height="360" aria-label="DexTutor 教师在仿真中完成硬币翻转与接住的连续动作；静音循环。">
-                      <source src="assets/videos/dextutor-coin.mp4" type="video/mp4">
-                      你的浏览器不能播放这个视频。
-                    </video>
-                    <span class="play-note">点击暂停 / 继续</span>
-                  </figure>
-                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 06</span>　硬币翻转：飞行动力学与接触时序，正是遥操作很难示范的技能。</span><span>来自 DexTutor 项目页</span></div>
-                  <div class="token-card reveal d5" style="--gold:var(--coral);--gold-rgb:var(--coral-rgb)">
-                    <span class="label">SAME CHECK, THREE JOBS</span>
-                    <p><strong>筛演示</strong> · <strong>评学生</strong> · <strong>作为 RL reward</strong>。教师能查询精确的模拟状态；学生只能从视觉、关节、语言里自己推断。</p>
-                  </div>
-                  <div class="caption-row reveal d6">
-                    <span class="tag">项目报告 · 2026-12-19</span>
-                    <span class="tag tag--neutral">UMass Amherst · Genesis AI · UNC</span>
-                  </div>
-                  <div class="callout reveal d7"><span class="callout-kicker">UNION WITH THE READING LIST</span>PPT 的前沿雷达没有单列 DexTutor；它补上的是一条更一般的监督路线：<strong>把“写检查”和“写解法”分给不同 agent</strong>，并以代码执行接地。</div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：Cao, Li, Choi et al., <em>DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies</em>，2026-12-19 项目报告，<a href="https://dextutor.github.io/" target="_blank" rel="noopener">dextutor.github.io</a>；视频来自项目页。</span>
-              <span class="foot-num">10 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 11 · DexTutor 证据与边界 -->
-          <section class="slide accent-coral" id="slide-11" data-slide="11" data-title="DexTutor：可验证的教师，不等于可学习的教师" data-group="02 · 五篇精读" data-time="15:25–17:10" data-watermark="CODE" aria-label="DexTutor：可验证的教师，不等于可学习的教师" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">05</span><span class="eyebrow-rule"></span><span>PAPER 04 · EVIDENCE &amp; BOUNDARY</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">DexTutor：可验证的教师，<span class="accent-text">不等于可学习的教师</span></h2>
-              <p class="lead reveal d2">结果覆盖发现、教学效率与真实迁移，但统计与评测边界需要和宣传语一起读。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">02</span><span class="eyebrow-rule"></span><span>MODEL-BASED RL</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">Super Visual Mimic: <span class="accent-text">practise inside a world model</span></h2>
+              <p class="lead reveal d2">A terrain-aware differentiable model turns visual whole-body learning into a single-stage loop.</p>
             </header>
             <div class="slide-body">
               <div class="stack-gap">
-                <div class="stat-grid reveal d2">
-                  <div class="stat"><span class="stat-num">58 <small style="font-size:26px;letter-spacing:0;color:var(--faint)">vs</small> 40</span><span class="stat-label">66 个生成任务中，agent 程序 vs 人类遥操作解决的任务数</span><span class="stat-note">same scenes &amp; hand controller · one collection round</span></div>
-                  <div class="stat"><span class="stat-num">κ 0.72</span><span class="stat-label">agent 写的 check 与人类判定的 agreement</span><span class="stat-note">两位人类之间 κ = 0.75 · 950 rollouts</span></div>
-                  <div class="stat"><span class="stat-num">62 <small style="font-size:26px;letter-spacing:0;color:var(--faint)">→</small> 97%</span><span class="stat-label">四个 pilot 任务上 RL 前后的平均仿真成功率</span><span class="stat-note">single-run training curves</span></div>
-                  <div class="stat"><span class="stat-num">44%</span><span class="stat-label">达到 90% 成功所需 RL steps 的减少</span><span class="stat-note">50 agent vs 50 teleop demos · first crossing</span></div>
-                </div>
-
-                <div class="cols-55-45">
-                  <div class="card reveal d3">
-                    <span class="kicker" style="color:var(--coral)">WHAT HOLDS UP · 证据里最扎实的部分</span>
-                    <ul class="bullets bullets--tight">
-                      <li><strong>覆盖更广：</strong>66 个任务中 38 个双方都解、20 个只有 agent 解、2 个只有人解、6 个都没解；严标准下 27 个程序在 ≥9/10 unseen layouts 上通过。</li>
-                      <li><strong>检查器可信但不等于正确率：</strong>447 次压力测试里，不动 / 空闲 / 乱推均 0 次通过；105/105 真正成功被接受；明显失败 ≤1/320 被接受（且未复现）。</li>
-                      <li><strong>但“好老师”≠“好学”：</strong>五个演示的 mini 实验里 agent 12.7% vs teleop 14.1%，95% CI 跨零；有老师 20/20，学生仍只有 17/100（jar）。</li>
-                      <li><strong>真实机器人：</strong>每段是 RL-trained visuomotor policy zero-shot 迁移；起始布局与仿真对齐到约 1 cm，展示成功案例但没有总体硬件成功率。</li>
-                    </ul>
+                <div class="loop-diagram reveal d2">
+                  <div class="loop-stage">
+                    <span class="stage-index">01 / COLLECT</span>
+                    <h3>Two policies, one decoder</h3>
+                    <p><strong>2,048</strong> visual + <strong>2,048</strong> motion-tracking robots. The depth policy sees terrain; the tracker sees a reference motion.</p>
                   </div>
-
-                  <div class="warn-band reveal d4" style="grid-template-columns:1fr;margin-top:0;height:100%">
-                    <div style="display:flex;flex-direction:column;gap:11px">
-                      <span class="kicker" style="color:var(--coral);margin:0">THREE OPEN LOOPS · 读结论前先问</span>
-                      <div><strong style="font-size:25px">01　模拟 ≠ 现实</strong><p>液体、布料等效果难以建模和检查；真机只覆盖与仿真对齐的布局。</p></div>
-                      <div><strong style="font-size:25px">02　会解题 ≠ 会教学</strong><p>学生的观测里没有接触力 / 触觉；教师可能依赖学生看不见的线索。报告中的曲线每个只跑一次。</p></div>
-                      <div><strong style="font-size:25px">03　评价本身需要审计</strong><p>自然语言的“pick up”可以指事件或终态；同一 check 可以筛数据、判分、发奖——也可能被策略利用。</p></div>
-                    </div>
+                  <div class="loop-arrow" aria-hidden="true">→</div>
+                  <div class="loop-stage loop-stage--2">
+                    <span class="stage-index">02 / FIT</span>
+                    <h3>Learn robot dynamics</h3>
+                    <p><strong>48 body probes</strong> supply signed distance + surface normal. The world model f<sub>ω</sub> predicts the next robot state — not the terrain.</p>
+                  </div>
+                  <div class="loop-arrow" aria-hidden="true">→</div>
+                  <div class="loop-stage loop-stage--3">
+                    <span class="stage-index">03 / IMAGINE</span>
+                    <h3>Backprop through imagination</h3>
+                    <p>Roll out H steps, collect tracking reward; stop-gradient through the depth renderer; align the visual latent with the privileged tracker.</p>
                   </div>
                 </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">来源：DexTutor 项目报告 <a href="https://dextutor.github.io/" target="_blank" rel="noopener">dextutor.github.io</a>（Findings 1–4、Limitations）；独立评注：<a href="https://changhyunchoi.com/paper/p/dextutor/" target="_blank" rel="noopener">Changhyun Choi 的论文笔记</a>（2026-12-19）。</span>
-              <span class="foot-num">11 / 22</span>
-            </footer>
-          </section>
 
-          <!-- 12 · DexForesight 方法 -->
-          <section class="slide accent-violet" id="slide-12" data-slide="12" data-title="DexForesight：让策略在部署时带着隐式空间预见" data-group="02 · 五篇精读" data-time="17:10–19:00" data-watermark="FORE" aria-label="DexForesight：让策略在部署时带着隐式空间预见" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">06</span><span class="eyebrow-rule"></span><span>PAPER 05 · WORLD-ACTION MODEL</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">DexForesight：让策略在部署时“带着”<span class="accent-text">隐式空间预见</span></h2>
-              <p class="lead reveal d2">训练时学一个预测 3D 手点与视觉动力学变化的世界模型，再把它的 query 表征对齐进策略。</p>
-            </header>
-            <div class="slide-body">
-              <div class="cols-55-45">
-                <div class="stack-gap">
-                  <figure class="media media--contain reveal d2" style="aspect-ratio:2400/1303;background:#fffdf8">
-                    <img src="assets/images/dexf_pipeline.webp" width="2400" height="1303" alt="DexForesight 系统图：左侧空间动力学世界模型学习未来 DINO 特征与未来 3D 手点；中间通过 query alignment 将世界 query 对齐到 policy query；右侧行动专家输出动作，部署时只需视觉语言与状态。">
-                  </figure>
-                  <div class="media-caption reveal d3"><span><span class="fig">FIG. 07</span>　官方 pipeline：左侧是训练时的 <em>spatial dynamics world model</em>，右侧是部署时保留的 VLA policy。</span><span>来自 project page</span></div>
-                  <div class="callout reveal d4"><span class="callout-kicker">THE KEY MOVE · 从“预测未来”到“迁移未来表征”</span>冻结世界模型后，用 <strong>token / relational alignment</strong> 把 policy queries 拉向 predictive world queries；动作专家于是直接消费带有动力学信息的 policy latent。部署时不需要显式生成未来。</div>
-                </div>
-
-                <div class="media-side">
-                  <div class="dexf-steps reveal d3">
-                    <div class="dexf-step">
-                      <span class="n">01</span>
-                      <h3>学空间动力学</h3>
-                      <p>输入 RGB、离线深度、语言、机器人状态、运动学手几何；<strong>Hand Flow Expert</strong> 预测 3D 手点位移，<strong>Visual Dynamics Expert</strong> 预测 DINO 特征变化。</p>
-                      <span class="tag">training only</span>
-                    </div>
-                    <div class="dexf-step">
-                      <span class="n">02</span>
-                      <h3>冻结并对齐 query</h3>
-                      <p>世界模型参数冻结；policy queries 与 predictive world queries 做 token / relational objectives，对齐后的 policy latent 送入 <strong>Action Expert</strong>。</p>
-                      <span class="tag">query alignment</span>
-                    </div>
-                    <div class="dexf-step">
-                      <span class="n">03</span>
-                      <h3>只带策略上路</h3>
-                      <p>部署只保留 policy；输入 RGB + language + robot state，<strong>不要 depth，不做 explicit future prediction</strong>。报告时延 230.4 ms vs 227.4 ms。</p>
-                      <span class="tag">RGB-only deployment</span>
-                    </div>
-                    <div class="dexf-step">
-                      <span class="n">04</span>
-                      <h3>数据与课程</h3>
-                      <p>约 370 h、60 个真实演示任务；100 h 子集加离线深度。三阶段：Warmup → Dynamics pretraining → Depth injection。</p>
-                      <span class="tag">370 h / 60 tasks</span>
-                    </div>
+                <div class="cols-50">
+                  <div>
+                    <figure class="media media--16x9 reveal d3">
+                      <img src="assets/images/svm_method.webp" width="1440" height="810" alt="Super Visual Mimic method figure: a visual policy with depth images and a privileged motion tracker, 2,048 environments each, sharing one motor decoder.">
+                    </figure>
+                    <div class="media-caption reveal d4"><span><span class="fig">FIG. 01</span>　Official method figure: two encoders, one shared motor decoder.</span><span>supervisualmimic.github.io</span></div>
                   </div>
-                  <div class="callout reveal d4"><span class="callout-kicker">WHY HAND FLOW?</span>手背对相机的手指也可能被遮挡；用运动学手几何监督 3D 手点位移，让世界模型“看见”相机看不到的<strong>手内动力学</strong>。</div>
+                  <div class="stack-gap">
+                    <div class="stat-grid stat-grid--3 reveal d3">
+                      <div class="stat"><span class="stat-num">&lt;2 <small style="font-size:18px;letter-spacing:0">GPU·h</small></span><span class="stat-label">beat PHP’s 41 GPU·h</span></div>
+                      <div class="stat"><span class="stat-num">7 <small style="font-size:18px;letter-spacing:0">h</small></span><span class="stat-label">one GPU → generalist</span></div>
+                      <div class="stat"><span class="stat-num">82.0%</span><span class="stat-label">unseen-pair courses</span></div>
+                    </div>
+                    <div class="ablation reveal d4">
+                      <div class="ablation-title">Terrain input <span>course score / 185</span></div>
+                      <div class="ablation-row"><span>48 body-centric probes</span><span class="ablation-track"><span class="ablation-fill" style="--w:90.1%;--ar:var(--teal-rgb)"></span></span><span class="val" style="--ar:var(--teal-rgb)">166.7</span></div>
+                      <div class="ablation-row"><span>Height map</span><span class="ablation-track"><span class="ablation-fill" style="--w:84.2%;--ar:var(--blue-rgb)"></span></span><span class="val" style="--ar:var(--blue-rgb)">155.8</span></div>
+                      <div class="ablation-row"><span>No terrain input</span><span class="ablation-track"><span class="ablation-fill" style="--w:36.2%;--ar:var(--coral-rgb)"></span></span><span class="val" style="--ar:var(--coral-rgb)">67.0</span></div>
+                    </div>
+                    <div class="callout reveal d5"><span class="callout-kicker">GEOMETRY BEATS GUESSING</span>Deploy with <strong>87×58 depth at 50 Hz</strong>; no reference clip, tracker or world model remains.</div>
+                  </div>
                 </div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：Chen et al., <em>DexForesight</em>, <a href="https://arxiv.org/abs/2611.11166" target="_blank" rel="noopener">arXiv:2611.11166v2</a>；方法图与训练细节来自 <a href="https://dexforesight.github.io/" target="_blank" rel="noopener">dexforesight.github.io</a>。</span>
-              <span class="foot-num">12 / 22</span>
+              <span class="foot-source">Liu et al., <em>Super Visual Mimic</em>, <a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">arXiv:2612.23596v1</a> §3–4 · <a href="https://supervisualmimic.github.io/" target="_blank" rel="noopener">project page</a> for the figure, ablations and unseen-pair results.</span>
+              <span class="foot-num">04 / 13</span>
             </footer>
           </section>
 
-          <!-- 13 · DexForesight 证据 -->
-          <section class="slide accent-violet" id="slide-13" data-slide="13" data-title="DexForesight：把预见的收益搬进只跑 RGB 的策略" data-group="02 · 五篇精读" data-time="19:00–20:45" data-watermark="FORE" aria-label="DexForesight：把预见的收益搬进只跑 RGB 的策略" aria-hidden="true" inert>
+          <!-- 05 · SuperSONIC -->
+          <section class="slide accent-gold" id="slide-5" data-slide="5" data-title="SuperSONIC: one body, three time scales" data-group="01 · Five papers" data-time="6:20–8:30" data-watermark="S1" aria-label="SuperSONIC: one body, three time scales" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">06</span><span class="eyebrow-rule"></span><span>PAPER 05 · EVIDENCE &amp; BOUNDARY</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">DexForesight：把预见的收益搬进<span class="accent-text">只跑 RGB 的策略</span></h2>
-              <p class="lead reveal d2">指标显示小幅但一致的提升；最有说服力的是推理时延几乎不变、世界模型被完全移除。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>HIERARCHICAL LOCO-MANIPULATION</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">SuperSONIC: <span class="accent-text">one body, three time scales</span></h2>
+              <p class="lead reveal d2">S2 chooses. S1 anticipates 1.6 seconds. S0 closes the loop at 50 Hz.</p>
             </header>
             <div class="slide-body">
-              <div class="cols-55-45">
+              <div class="cols-60-40">
                 <div class="stack-gap">
-                  <div class="stat-grid reveal d2">
-                    <div class="stat"><span class="stat-num stat-num--long">49.4 → 60.5%</span><span class="stat-label">DexJoCo 仿真总体成功率</span><span class="stat-note">11 tasks · +11.1 pts over base</span></div>
-                    <div class="stat"><span class="stat-num">58.3%</span><span class="stat-label">真实机器人任务成功率</span><span class="stat-note">strongest baseline 50.0% · 3 tasks</span></div>
-                    <div class="stat"><span class="stat-num">+1.3%</span><span class="stat-label">推理时延增加</span><span class="stat-note">230.4 ms vs 227.4 ms · QwenVLA</span></div>
-                    <div class="stat"><span class="stat-num">−26.3%</span><span class="stat-label">未来 3D 手点位移误差（0.54 s）</span><span class="stat-note">linear probe: 10.01 vs 13.59 mm</span></div>
-                  </div>
-
-                  <div class="card reveal d3">
-                    <div class="bar-chart-head" style="margin-bottom:8px"><span class="bar-chart-title">为什么是 query alignment，而不是直接预测未来？</span><span class="bar-chart-note">overall success on 11 sim tasks</span></div>
-                    <div class="analysis-bars" style="display:flex;flex-direction:column;gap:10px">
-                      <div class="bar-row" style="grid-template-columns:300px 1fr 75px;--bar-rgb:var(--teal-rgb)"><span>DexForesight · query alignment</span><span class="bar-track"><span class="bar-fill" style="--w:93.8%"></span></span><span class="bar-value">60.5%</span></div>
-                      <div class="bar-row" style="grid-template-columns:300px 1fr 75px;--bar-rgb:var(--faint)"><span>最强 direct-prediction control</span><span class="bar-track"><span class="bar-fill" style="--w:82.3%"></span></span><span class="bar-value" style="color:var(--muted)">53.1%</span></div>
-                      <div class="bar-row" style="grid-template-columns:300px 1fr 75px;--bar-rgb:var(--gold-rgb)"><span>QwenVLA action-only base</span><span class="bar-track"><span class="bar-fill" style="--w:76.6%"></span></span><span class="bar-value" style="color:var(--gold)">49.4%</span></div>
+                  <div class="hier-stack reveal d2" style="height:auto;justify-content:flex-start">
+                    <div class="hier-layer">
+                      <div class="hier-badge">S2</div>
+                      <div class="hier-main"><h3>Agentic planner <small>API · GUI · visual target</small></h3><p>Turn a request into a skill + target point.</p></div>
+                      <div class="hier-side"><strong>SLOW</strong><span>semantic intent</span></div>
+                    </div>
+                    <div class="hier-down">skill + visual target</div>
+                    <div class="hier-layer hier-layer--s1">
+                      <div class="hier-badge">S1</div>
+                      <div class="hier-main"><h3>Perceptive policy <small>GR00T 2 Lightning · 2B</small></h3><p>Flow matching · 80 steps / 1.6 s · motion + intention tokens.</p></div>
+                      <div class="hier-side"><strong>80 STEPS</strong><span>action chunk</span></div>
+                    </div>
+                    <div class="hier-down">motion + intention + grippers</div>
+                    <div class="hier-layer hier-layer--s0">
+                      <div class="hier-badge">S0</div>
+                      <div class="hier-main"><h3>Whole-body control <small>29 DoF · 50 Hz</small></h3><p>Joint targets; 524k parallel simulations on 256 GPUs.</p></div>
+                      <div class="hier-side"><strong>50 Hz</strong><span>balance + tracking</span></div>
                     </div>
                   </div>
-
-                  <div class="callout reveal d4"><span class="callout-kicker">WHAT SURVIVES · 世界模型已移除</span>线性探针显示，仅从冻结的 policy 特征就能预测未来 3D 手点位移：DexForesight 在 0.54 s 为 <strong>10.01 mm</strong>，base QwenVLA 为 <strong>13.59 mm</strong>。这说明“预见”被蒸馏进了 policy latent，而不是靠推理时再开一个世界模型。</div>
+                  <div class="stat-grid stat-grid--3 reveal d3">
+                    <div class="stat"><span class="stat-num">3,328 <small style="font-size:18px;letter-spacing:0">h</small></span><span class="stat-label">S0 motion data</span><span class="stat-note">1.44M clips</span></div>
+                    <div class="stat"><span class="stat-num">10,295 <small style="font-size:18px;letter-spacing:0">h</small></span><span class="stat-label">S1 training data</span><span class="stat-note">8.8k sim + 1.47k real</span></div>
+                    <div class="stat"><span class="stat-num">94%</span><span class="stat-label">tabletop pickup</span><span class="stat-note">100 objects</span></div>
+                  </div>
                 </div>
 
                 <div class="media-side">
                   <figure class="media media--16x9 reveal d3">
-                    <span class="media-badge">REAL ROBOT · CLOSE BOX</span>
-                    <video muted loop playsinline preload="none" poster="assets/images/posters/dexforesight-closebox.jpg" width="1280" height="720" aria-label="DexForesight 真实机器人 Close Box 任务：双手协作将盒盖对准并压合；静音循环。">
-                      <source src="assets/videos/dexforesight-closebox.mp4" type="video/mp4">
-                      你的浏览器不能播放这个视频。
-                    </video>
-                    <span class="play-note">点击暂停 / 继续</span>
+                    <img src="assets/images/supersonic_intention.jpg" width="1600" height="900" alt="A G1 humanoid climbing stairs with green future target points for pelvis, ankles and hands.">
                   </figure>
-                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 08</span>　Sharpa North + 22-DoF Sharpa Wave hands；三个真机任务：Close Box、Insert Battery、Screw On Lid。</span><span>官方 clip（节选）</span></div>
-                  <div class="card card--tight card--flat reveal d5">
-                    <ul class="bullets bullets--tight">
-                      <li><strong>范围：</strong>11 个 DexJoCo 仿真任务 + 3 个真实任务；最强基线是架构匹配的 QwenVLA，但不代表所有 world-action models。</li>
-                      <li><strong>依赖训练资源：</strong>约 370 h、60 个任务；离线深度由 stereo RGB 估计，手几何来自运动学模型。</li>
-                      <li><strong>可扩展性：</strong>增益在仿真 +11.1 pts、真机 +8.3 pts；尚未展示跨 embodiment、开放世界新任务的大规模泛化；未见开源代码。</li>
-                    </ul>
-                  </div>
-                  <div class="caption-row reveal d6">
-                    <span class="tag">arXiv:2611.11166v2</span>
-                    <span class="tag tag--neutral">Sharpa · SJTU · CUHK · FDU</span>
-                  </div>
+                  <div class="media-caption reveal d4"><span><span class="fig">FIG. 02</span>　Green dots: future targets at 0.1 s spacing.</span><span>nvlabs.github.io/SuperSONIC</span></div>
+                  <div class="token-card reveal d5"><span class="label">INTENTION TOKEN · 32-D</span><p><strong>14 body parts × 10 future targets</strong> in the pelvis frame → one 32-D token.</p></div>
+                  <div class="callout reveal d6"><span class="callout-kicker">GLOBAL TARGETS · 1,024 LONG CLIPS</span><strong>30.3% → 77.3%</strong> terrain success. Overall real results allow up to two automatic retries.</div>
+                  <div class="caption-row reveal d7"><span class="tag">NVIDIA GEAR · 2026</span><span class="tag tag--neutral">Technical report / project page</span></div>
                 </div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：<a href="https://arxiv.org/abs/2611.11166" target="_blank" rel="noopener">DexForesight, arXiv:2611.11166v2</a>；<a href="https://dexforesight.github.io/" target="_blank" rel="noopener">项目页 results</a>（11 个仿真任务、3 个真机任务、时延、linear probe 与 ablation）；视频来自项目页。</span>
-              <span class="foot-num">13 / 22</span>
+              <span class="foot-source">NVIDIA GEAR, <em>SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation</em>, 2026, <a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">project page</a>; figure from the project page. No arXiv or peer-reviewed version found as of 2026-12-22.</span>
+              <span class="foot-num">05 / 13</span>
             </footer>
           </section>
 
-          <!-- 14 · 横向比较 -->
-          <section class="slide accent-teal" id="slide-14" data-slide="14" data-title="五篇工作并排看：不同的可扩展单元" data-group="03 · 横向比较" data-time="20:45–22:35" data-watermark="MATRIX" aria-label="五篇工作并排看：不同的可扩展单元" aria-hidden="true" inert>
+          <!-- 06 · DexTutor -->
+          <section class="slide accent-coral" id="slide-6" data-slide="6" data-title="DexTutor: write the test before the teacher" data-group="01 · Five papers" data-time="8:30–10:35" data-watermark="CODE" aria-label="DexTutor: write the test before the teacher" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">07</span><span class="eyebrow-rule"></span><span>SYNTHESIS · CROSS-PAPER MATRIX</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">五篇工作并排看：不同的<span class="accent-text">“可扩展单元”</span></h2>
-              <p class="lead reveal d2">比较维度不是谁 SOTA，而是：什么被抽象、什么被监督、世界模型在哪里工作、最后在什么条件下部署。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">04</span><span class="eyebrow-rule"></span><span>AGENTIC SUPERVISION</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">DexTutor: <span class="accent-text">write the test before the teacher</span></h2>
+              <p class="lead reveal d2">Code becomes supervision: a frozen success check generates demonstrations, labels and rewards.</p>
             </header>
             <div class="slide-body">
-              <div class="matrix-wrap reveal d2">
-                <table class="matrix-table">
-                  <colgroup>
-                    <col class="c-work"><col class="c-abs"><col class="c-sup"><col class="c-wm"><col class="c-dep"><col class="c-evid">
-                  </colgroup>
-                  <thead>
-                    <tr>
-                      <th>工作 / 时间</th>
-                      <th>核心抽象</th>
-                      <th>监督 / 数据引擎</th>
-                      <th>世界模型 / 物理</th>
-                      <th>迁移 / 部署</th>
-                      <th>证据强度</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><div class="work" style="--chip-rgb:var(--teal-rgb)"><span class="dot" aria-hidden="true"></span><span>SimToolReal<small>RSS 2026 · arXiv:2602.16863</small></span></div></td>
-                      <td><strong>物体位姿 o<sub>t</sub> / 目标 g<sub>t</sub></strong> + 粗抓取框 φ；一个 goal-reaching policy。</td>
-                      <td>程序化工具 primitives + 随机目标位姿；goal-conditioned RL；<strong>无 teleop 训练</strong>。</td>
-                      <td>无学习 WM；物理仿真 + 域随机化 + 非对称 critic。</td>
-                      <td>human video → 6D goal trajectory；真实零样本 <strong>120 rollouts</strong>。</td>
-                      <td>24 tasks / 12 objects / 6 categories；<strong>+37%</strong> task progress；失败分析诚实。</td>
-                    </tr>
-                    <tr>
-                      <td><div class="work" style="--chip-rgb:var(--blue-rgb)"><span class="dot" aria-hidden="true"></span><span>Super Visual Mimic<small>arXiv:2612.23596v1</small></span></div></td>
-                      <td><strong>48 个地形探针</strong> φ(s) ∈ R<sup>192</sup> + 共享 latent z<sup>v</sup> / z<sup>m</sup>。</td>
-                      <td>仿真 transitions；<strong>单阶段</strong>联合 privileged motion tracker + visual policy。</td>
-                      <td>可微 WM 只预测机器人状态；在 imagined rollout 中反传 return。</td>
-                      <td>depth + direction + proprio；新地形 / 跨模拟器；真机未给总体成功率。</td>
-                      <td><strong>&lt;2 GPU·h</strong> vs PHP 41；<strong>82.0%</strong> unseen-pair courses。</td>
-                    </tr>
-                    <tr>
-                      <td><div class="work" style="--chip-rgb:var(--gold-rgb)"><span class="dot" aria-hidden="true"></span><span>SuperSONIC<small>NVIDIA GEAR · 技术报告 · 2026.12</small></span></div></td>
-                      <td><strong>S2 → S1 → S0</strong>；motion token (64) + intention token (32) + gripper (2)。</td>
-                      <td><strong>3,328 h</strong> S0 motion；<strong>10,295 h</strong> S1 sim + real；Flow-GRPO。</td>
-                      <td>System 1 flow matching 预测未来 video latents + action；S0 为 50 Hz 全身控制器。</td>
-                      <td>真实 Unitree G1；VR 遥操作 + VLA agent；94% pickup、88% placement。</td>
-                      <td>系统级验证强；<strong>复现成本高</strong>，尚无同行评审版本。</td>
-                    </tr>
-                    <tr>
-                      <td><div class="work" style="--chip-rgb:var(--coral-rgb)"><span class="dot" aria-hidden="true"></span><span>DexTutor<small>项目报告 · 2026-12-19</small></span></div></td>
-                      <td><strong>frozen executable check</strong> + teacher program；代码作为可验证的监督接口。</td>
-                      <td>coding agents 生成场景、检查、程序；demonstrations → VLA SFT + PPO。</td>
-                      <td>无学习 WM；Genesis 物理仿真 + exact poses / contacts / forces。</td>
-                      <td>仿真多任务；真机示例对齐至约 1 cm；<strong>无总体硬件成功率</strong>。</td>
-                      <td>66 tasks：<strong>58 vs 40</strong>；4 pilot 单 run；κ = 0.72。</td>
-                    </tr>
-                    <tr>
-                      <td><div class="work" style="--chip-rgb:var(--violet-rgb)"><span class="dot" aria-hidden="true"></span><span>DexForesight<small>arXiv:2611.11166v2</small></span></div></td>
-                      <td><strong>policy query ↔ world query</strong>；把空间预见压进策略 latent。</td>
-                      <td>370 h / 60 tasks；100 h depth subset；offline depth + 运动学手几何。</td>
-                      <td>action-conditioned spatial WM：hand-point flow + DINO dynamics；冻结后<strong>丢弃</strong>。</td>
-                      <td>RGB + language + state；无 depth / future prediction；<strong>+1.3%</strong> latency。</td>
-                      <td>11 sim / 3 real；<strong>+11.1 / +8.3 pts</strong>；范围较窄、未见开源。</td>
-                    </tr>
-                  </tbody>
-                </table>
+              <div class="stack-gap">
+                <div class="mini-pipeline reveal d2">
+                  <article class="mini-step">
+                    <span class="step-no">01 / GOAL</span><h3>One sentence</h3><p>A natural-language task.</p><span class="step-note">e.g. pour the brick into the bowl</span>
+                  </article>
+                  <article class="mini-step">
+                    <span class="step-no">02 / SCENE</span><h3>Genesis scene</h3><p>Randomise layouts; split dev / test.</p><span class="step-note">cheap, parallel, exact state</span>
+                  </article>
+                  <article class="mini-step">
+                    <span class="step-no">03 / CHECK</span><h3>Freeze the scorer</h3><p>Executable test; rejects idling.</p><span class="step-note">only the spec writer may amend</span>
+                  </article>
+                  <article class="mini-step">
+                    <span class="step-no">04 / TEACHER</span><h3>Write the program</h3><p>Reads poses, contacts and forces.</p><span class="step-note">must pass the frozen check</span>
+                  </article>
+                  <article class="mini-step">
+                    <span class="step-no">05 / STUDENT</span><h3>VLA + PPO</h3><p>Imitate verified demos; then RL.</p><span class="step-note">check filters, grades, rewards</span>
+                  </article>
+                </div>
+
+                <div class="stat-grid reveal d3">
+                  <div class="stat"><span class="stat-num">58 vs 40</span><span class="stat-label">tasks solved on 66 tasks</span><span class="stat-note">agent programs vs human teleoperation</span></div>
+                  <div class="stat"><span class="stat-num">κ 0.72</span><span class="stat-label">check ↔ human agreement</span><span class="stat-note">human ↔ human: 0.75</span></div>
+                  <div class="stat"><span class="stat-num">62 <small style="font-size:23px;letter-spacing:0;color:var(--faint)">→</small> 97%</span><span class="stat-label">sim success after RL</span><span class="stat-note">4 pilot tasks · single-run curves</span></div>
+                  <div class="stat"><span class="stat-num">−44%</span><span class="stat-label">RL steps to 90% success</span><span class="stat-note">50 agent vs 50 teleop demos</span></div>
+                </div>
+
+                <div class="callout reveal d4"><span class="callout-kicker">ONE CHECK, THREE JOBS</span><strong>Filter</strong> demonstrations · <strong>grade</strong> students · <strong>pay</strong> the RL reward. But a perfect teacher is not automatically a learnable teacher: the real robot report shows example transfers, not an aggregate success rate.</div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">表内数字均来自前文对应论文 / 项目页；这是 2026-12-22 的阅读比较，不是统一 benchmark 排名。官方来源与完整引用见 README 及本地综述文档。</span>
-              <span class="foot-num">14 / 22</span>
+              <span class="foot-source">Cao, Li, Choi et al., <em>DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies</em>, <a href="https://dextutor.github.io/" target="_blank" rel="noopener">dextutor.github.io</a>, 2026-12-19 — a project report (not an arXiv paper).</span>
+              <span class="foot-num">06 / 13</span>
             </footer>
           </section>
 
-          <!-- 15 · 三条设计模式 -->
-          <section class="slide accent-blue" id="slide-15" data-slide="15" data-title="从五篇工作抽出三条设计模式" data-group="03 · 横向比较" data-time="22:35–24:20" data-watermark="×3" aria-label="从五篇工作抽出三条设计模式" aria-hidden="true" inert>
+          <!-- 07 · DexForesight -->
+          <section class="slide accent-violet" id="slide-7" data-slide="7" data-title="DexForesight: distil foresight, keep only the policy" data-group="01 · Five papers" data-time="10:35–12:45" data-watermark="FORE" aria-label="DexForesight: distil foresight, keep only the policy" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">07</span><span class="eyebrow-rule"></span><span>WHAT TRANSFERS · 三条设计模式</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">从五篇工作抽出<span class="accent-text">三条设计模式</span></h2>
-              <p class="lead reveal d2">它们不是普适定律，但比单个模型结构更可复用——也是我们做下一项研究时可以借的“杠杆”。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">05</span><span class="eyebrow-rule"></span><span>WORLD-ACTION MODEL</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">DexForesight: <span class="accent-text">distil foresight, keep the policy</span></h2>
+              <p class="lead reveal d2">Train a spatial world model. Align policy queries to its predictions. Remove the world model.</p>
+            </header>
+            <div class="slide-body">
+              <div class="cols-60-40">
+                <div class="stack-gap">
+                  <figure class="media media--contain reveal d2" style="aspect-ratio:2400/1303;background:#fffdf8">
+                    <img src="assets/images/dexf_pipeline.webp" width="2400" height="1303" alt="DexForesight pipeline: a spatial dynamics world model predicts hand flow and DINO features; query alignment transfers it into a VLA policy whose action expert runs alone at inference.">
+                  </figure>
+                  <div class="media-caption reveal d3"><span><span class="fig">FIG. 03</span>　Official pipeline: train the world model (left), align its queries (middle), keep only the policy (right).</span><span>dexforesight.github.io</span></div>
+                  <div class="callout reveal d4"><span class="callout-kicker">FROM PREDICTION TO REPRESENTATION</span>Depth and hand geometry are <strong>training-time teachers</strong>. At deployment the policy sees only RGB + language + robot state — no depth, no explicit future.</div>
+                </div>
+
+                <div class="stack-gap">
+                  <div class="stat-grid stat-grid--2 reveal d3">
+                    <div class="stat"><span class="stat-num stat-num--md">60.5%</span><span class="stat-label">sim success</span><span class="stat-note">49.4% base · 11 tasks</span></div>
+                    <div class="stat"><span class="stat-num stat-num--md">58.3%</span><span class="stat-label">real success</span><span class="stat-note">50.0% strongest baseline · 3 tasks</span></div>
+                    <div class="stat"><span class="stat-num stat-num--md">+1.3%</span><span class="stat-label">inference latency</span><span class="stat-note">230.4 vs 227.4 ms</span></div>
+                    <div class="stat"><span class="stat-num stat-num--md">−26.3%</span><span class="stat-label">future hand-point error</span><span class="stat-note">at 0.54 s · linear probe</span></div>
+                  </div>
+                  <div class="callout reveal d4"><span class="callout-kicker">ABLATION</span>Query alignment <strong>60.5%</strong> vs direct-prediction control <strong>53.1%</strong>; world model removed at test time.</div>
+                  <div class="caption-row reveal d5"><span class="tag">arXiv:2611.11166v2</span><span class="tag tag--neutral">370 h · 60 tasks</span></div>
+                </div>
+              </div>
+            </div>
+            <footer class="slide-foot">
+              <span class="foot-source">Chen et al., <em>DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight</em>, <a href="https://arxiv.org/abs/2611.11166" target="_blank" rel="noopener">arXiv:2611.11166v2</a> · <a href="https://dexforesight.github.io/" target="_blank" rel="noopener">project page</a> for the figure, latency and probe results.</span>
+              <span class="foot-num">07 / 13</span>
+            </footer>
+          </section>
+
+          <!-- 08 · Three design patterns -->
+          <section class="slide accent-blue" id="slide-8" data-slide="8" data-title="Three moves that generalise" data-group="02 · What transfers" data-time="12:45–14:25" data-watermark="×3" aria-label="Three moves that generalise" aria-hidden="true" inert>
+            <header class="slide-head">
+              <div class="eyebrow reveal"><span class="eyebrow-num">02</span><span class="eyebrow-rule"></span><span>WHAT TRANSFERS</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">Three moves <span class="accent-text">that generalise</span></h2>
+              <p class="lead reveal d2">Not universal laws — but reusable design leverage for the next project.</p>
             </header>
             <div class="slide-body">
               <div class="laws">
                 <article class="law-card reveal d2" data-big="φ">
-                  <div class="law-top"><span class="law-no">PATTERN 01</span><span class="law-line"></span></div>
-                  <h3>中间表示决定样本效率</h3>
-                  <p>SimToolReal 把任务压成<strong>目标位姿</strong>；SVM 把地形压成<strong>48 个探针</strong>；SuperSONIC 把运动压成 <strong>intention token</strong>；DexForesight 把预见压成 <strong>policy query</strong>。共同动作：只保留与决策有关、部署时可获得的变量。</p>
-                  <div class="law-evidence">
-                    <span class="chip chip--teal">o<sub>t</sub>, g<sub>t</sub></span>
-                    <span class="chip chip--blue">φ(s) ∈ R<sup>192</sup></span>
-                    <span class="chip chip--gold">32-D intention</span>
-                    <span class="chip chip--violet">world / policy query</span>
-                  </div>
-                  <div class="law-bottom">第一问：动作的条件是什么？哪些信息该被显式暴露，哪些该由网络自己推断？</div>
+                  <div class="law-top"><span class="law-no">01 / ABSTRACT</span><span class="law-line"></span></div>
+                  <h3>Compress the interface</h3>
+                  <p>Give the policy only the variables that decide the action: <strong>goal poses</strong> (SimToolReal), <strong>terrain probes</strong> (SVM), <strong>intention tokens</strong> (SuperSONIC), <strong>policy queries</strong> (DexForesight).</p>
+                  <div class="law-evidence"><span class="chip chip--teal">o<sub>t</sub>, g<sub>t</sub></span><span class="chip chip--blue">φ(s) ∈ R<sup>192</sup></span><span class="chip chip--gold">32-D intent</span><span class="chip chip--violet">query</span></div>
+                  <div class="law-bottom">Ask first: what is the action conditioned on?</div>
                 </article>
-
                 <article class="law-card reveal d3" data-big="→">
-                  <div class="law-top"><span class="law-no">PATTERN 02</span><span class="law-line"></span></div>
-                  <h3>让监督从富通道流向贫通道</h3>
-                  <p>仿真接触力、动作捕捉参考、教师程序的精确状态、离线深度——都只在训练时可用。通过 <strong>privileged critic / latent alignment / teacher-student / check-as-reward</strong>，把知识搬进部署时只有 RGB、本体和语言的策略。</p>
-                  <div class="law-evidence">
-                    <span class="chip chip--teal">privileged motion tracker</span>
-                    <span class="chip chip--blue">offline depth &amp; hand geometry</span>
-                    <span class="chip chip--coral">sim exact state → student</span>
-                  </div>
-                  <div class="law-bottom">这是对“信息不对称”的系统设计；许多看似是模型结构的技巧，本质是训练时 / 推理时可用信息的差。</div>
+                  <div class="law-top"><span class="law-no">02 / TRANSFER</span><span class="law-line"></span></div>
+                  <h3>Train rich, deploy lean</h3>
+                  <p>Privileged motion, depth, contact and code are available only in training. Use them as teachers — then remove them from the policy.</p>
+                  <div class="law-evidence"><span class="chip chip--teal">motion tracker</span><span class="chip chip--blue">offline depth</span><span class="chip chip--coral">code teacher</span><span class="chip chip--violet">query alignment</span></div>
+                  <div class="law-bottom">Many “model tricks” are really information-design choices.</div>
                 </article>
-
                 <article class="law-card reveal d4" data-big="∂">
-                  <div class="law-top"><span class="law-no">PATTERN 03</span><span class="law-line"></span></div>
-                  <h3>把物理写进约束与验证</h3>
-                  <p>地形查询、接触前 SDF 引导、contact-wrench WM、CoP 的 taxel 校准、可执行 success check：<strong>把守恒、接触几何、任务语义显式编码</strong>，而不是指望一个黑箱从数据里“悟”出物理。</p>
-                  <div class="law-evidence">
-                    <span class="chip chip--teal">terrain query</span>
-                    <span class="chip chip--gold">contact wrench</span>
-                    <span class="chip chip--coral">CoP tactile</span>
-                    <span class="chip chip--violet">executable check</span>
-                  </div>
-                  <div class="law-bottom">物理先验既是 regularizer，也是 verifier；它决定哪些数据可信、哪些想象可靠、哪些成功是真的。</div>
+                  <div class="law-top"><span class="law-no">03 / GROUND</span><span class="law-line"></span></div>
+                  <h3>Put physics in the loop</h3>
+                  <p>Query geometry, cut gradients at bad contacts, learn from wrenches, encode centre-of-pressure, and let executable checks decide success.</p>
+                  <div class="law-evidence"><span class="chip chip--teal">terrain query</span><span class="chip chip--gold">contact wrench</span><span class="chip chip--coral">CoP</span><span class="chip chip--violet">frozen check</span></div>
+                  <div class="law-bottom">Physics is both a prior and a verifier.</div>
                 </article>
               </div>
-              <div class="bottom-note reveal d6"><span class="note-mark" aria-hidden="true">×</span><div><strong>如果只能记住一句：</strong>这五篇工作分别给出五种“接口”——任务接口、动力学接口、时间尺度接口、监督接口、预见接口；真正的进展发生在这些接口被设计对的时候。</div></div>
+              <div class="bottom-note reveal d6"><span class="note-mark" aria-hidden="true">×</span><div><strong>The shared lesson:</strong> five papers, five interfaces — task, dynamics, time scale, supervision, foresight. Progress happens when the interface is right.</div></div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">归纳：作者基于五篇主线工作及 PPT 的 TGI / Toccata / Beyond Binary 延伸讨论；属于分析性总结，不是原作者提出的统一理论。</span>
-              <span class="foot-num">15 / 22</span>
+              <span class="foot-source">Author synthesis across the five primary papers and the PPT frontier discussions. The patterns are analytical, not the authors’ own taxonomy.</span>
+              <span class="foot-num">08 / 13</span>
             </footer>
           </section>
 
-          <!-- 16 · Radar A -->
-          <section class="slide accent-gold" id="slide-16" data-slide="16" data-title="S2 / S1 / S0：把慢思考、快行动、反射弧拆开" data-group="04 · PPT 雷达" data-time="24:20–26:05" data-watermark="A" aria-label="S2 / S1 / S0：把慢思考、快行动、反射弧拆开" aria-hidden="true" inert>
+          <!-- 09 · Hierarchy & tactile reflex -->
+          <section class="slide accent-gold" id="slide-9" data-slide="9" data-title="S2 / S1 / S0: slower thinking, faster reflexes" data-group="03 · PPT frontier" data-time="14:25–16:25" data-watermark="A" aria-label="S2 / S1 / S0: slower thinking, faster reflexes" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">08</span><span class="eyebrow-rule"></span><span>PPT RADAR · A · HIERARCHY &amp; TACTILE REFLEX</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">S2 / S1 / S0：把慢思考、快行动、<span class="accent-text">反射弧</span>拆开</h2>
-              <p class="lead reveal d2">PPT 的主线之一。关键不只是分层，而是层间到底传什么；以及“触觉”在这套体系里应该放在哪一层。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PPT THREAD A · HIERARCHY &amp; TACTILE REFLEX</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">S2 / S1 / S0: <span class="accent-text">slower thinking, faster reflexes</span></h2>
+              <p class="lead reveal d2">From SONIC to SuperSONIC — and the proposed loop between a semantic planner and a tactile S0.</p>
             </header>
             <div class="slide-body">
               <div class="cols-60-40">
                 <div class="timeline-mini">
                   <article class="era reveal d2">
-                    <div class="era-head"><h3>SONIC</h3><span class="tag tag--neutral">prior baseline</span><span class="era-date">Science Robotics 11(117) · 2026</span></div>
-                    <p>把 <em>motion tracking</em> 当作可扩展任务：用人类动作的密集监督训练单一全身控制器，再把统一 token 空间接到 VR / VLA。规模本身就是方法：<strong>42M 参数 / 700 h 动作 / 21k GPU·h</strong>。</p>
-                    <div class="era-foot"><span class="tag tag--neutral">42M params</span><span class="tag tag--neutral">100M+ frames</span><span class="tag tag--neutral">unified token space</span></div>
+                    <div class="era-head"><h3>SONIC</h3><span class="tag tag--neutral">baseline</span><span class="era-date">Science Robotics 2026</span></div>
+                    <p>Motion tracking at scale: one whole-body policy, one unified token space.</p>
+                    <div class="era-foot"><span class="tag tag--neutral">42M params</span><span class="tag tag--neutral">700 h motion</span><span class="tag tag--neutral">21k GPU·h</span></div>
                   </article>
                   <div class="delta-strip">motion token only　→　motion + intention token</div>
                   <article class="era era--new reveal d4">
-                    <div class="era-head"><h3>SuperSONIC</h3><span class="tag">core delta</span><span class="era-date">NVIDIA GEAR · Dec 2026</span></div>
-                    <p>保留 50 Hz 全身控制的骨架，但把<strong>感知技能</strong>叠上去：新增 System 2 agentic decider、System 1 感知策略（80 步 / 1.6 s），并引入 <strong>intention token</strong> 给脚落点、手部目标。数据、模型与 rollout 同时扩张。</p>
-                    <div class="era-foot"><span class="tag">S2 + S1 + S0</span><span class="tag">3,328 h S0</span><span class="tag">10,295 h S1</span><span class="tag">256 GPU · 524k sims</span></div>
+                    <div class="era-head"><h3>SuperSONIC</h3><span class="tag">core delta</span><span class="era-date">NVIDIA GEAR · 2026</span></div>
+                    <p>Adds an agentic S2, a perceptive S1 and an <strong>intention token</strong> on top of a 50 Hz body controller.</p>
+                    <div class="era-foot"><span class="tag">S2 + S1 + S0</span><span class="tag">3,328 h S0</span><span class="tag">10,295 h S1</span><span class="tag">80-step plan</span></div>
                   </article>
-                  <div class="callout reveal d6"><span class="callout-kicker">WHY IT MATTERS</span>层次化让慢的模型做慢的事（语义、重规划），让快的控制器做快的事（平衡、接触、50 Hz）。SuperSONIC 的贡献不是“又一个大模型”，而是展示了<strong>怎样把不同模型、不同数据、不同时间尺度通过 token 接起来</strong>。</div>
+                  <div class="callout reveal d6"><span class="callout-kicker">THE INTERFACE IS THE CONTRIBUTION</span>Slow semantic intent, mid-speed motion and fast balance each get their own timescale and token.</div>
                 </div>
-
                 <div class="stack-gap">
                   <div class="sharp-box reveal d3">
-                    <span class="kicker">PPT EXTENSION · TACTILE REFLEX</span>
-                    <p>PPT 的口号：<strong>S2 VLM（&lt;5 Hz）给 semantic intent，S0 Tactile（kHz）做 local slip reflex</strong>。</p>
+                    <span class="kicker">SHARPA CRAFTNET · TACTILE REFLEX</span>
+                    <p>Add a fast touch loop under a slow semantic planner.</p>
                     <div class="verdict-table">
-                      <div class="verdict-row verdict-row--warn"><span>PPT：S0 Tactile = kHz</span><b>公开资料 ≈100 Hz</b></div>
-                      <div class="verdict-row"><span>CraftNet：S2 ≈1 Hz / S1 ≈10 Hz / S0 ≈100 Hz</span><b>公开报道口径</b></div>
-                      <div class="verdict-row verdict-row--warn"><span>PPT：SimToolReal 78.2% 失败 = Zero Tactile</span><b>相关 ≠ 因果 / 论文未用触觉</b></div>
-                      <div class="verdict-row"><span>SimToolReal 使用 Sharpa Wave 手硬件</span><b>≠ 集成 S0</b></div>
+                      <div class="verdict-row"><span>S2 · plan</span><b>≈ 1 Hz</b></div>
+                      <div class="verdict-row"><span>S1 · move</span><b>≈ 10 Hz</b></div>
+                      <div class="verdict-row"><span>S0 · touch</span><b>≈ 100 Hz</b></div>
                     </div>
                   </div>
-                  <div class="callout reveal d5"><span class="callout-kicker">TURN IT INTO A HYPOTHESIS</span>给底层接上<strong>约 100 Hz 的触觉 + 本体反馈</strong>，让 S0 学局部滑移反射；上层 VLM 只给意图与目标。检验指标不是“有没有触觉”，而是<strong>掉落率、手内重定向成功率、位姿丢失是否下降</strong>。</div>
-                  <div class="card card--tight card--flat reveal d6">
-                    <p class="small" style="margin:0;color:var(--ink-2)">S0 / CraftNet 是 Sharpa 的另一套分层 VTLA 系统；<strong>它不是 SimToolReal 的组件</strong>，也不是 SuperSONIC 的 S0。把三者放进同一张图，是为了比较接口，不是把它们当成同一个系统。</p>
-                  </div>
+                  <div class="callout callout--warn reveal d5"><span class="callout-kicker">CHECK THE CLAIM</span>The PPT says S0 runs at “kHz”; public Sharpa material says <strong>about 100 Hz</strong>. SimToolReal uses a Sharpa hand, but not the S0 policy.</div>
+                  <div class="callout reveal d6"><span class="callout-kicker">TESTABLE NEXT STEP</span>Add slip feedback at S0. Measure <strong>drops</strong> and <strong>pose-loss failures</strong> — not just “does it have touch?”</div>
                 </div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：SONIC（<a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener">arXiv:2511.07820</a>；Science Robotics 2026）；<a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">SuperSONIC 项目页</a>；Sharpa CraftNet 官方报道（≈100 Hz）；<a href="https://dextutor.github.io/" target="_blank" rel="noopener">PPT / 报告推演</a>。</span>
-              <span class="foot-num">16 / 22</span>
+              <span class="foot-source">SONIC (<a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener">arXiv:2511.07820</a>, Science Robotics 2026) · <a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">SuperSONIC</a> · Sharpa CraftNet public material (~100 Hz S0) · PPT discussion.</span>
+              <span class="foot-num">09 / 13</span>
             </footer>
           </section>
 
-          <!-- 17 · Radar B -->
-          <section class="slide accent-blue" id="slide-17" data-slide="17" data-title="几何先验：世界模型不必从头想象地形" data-group="04 · PPT 雷达" data-time="26:05–27:50" data-watermark="B" aria-label="几何先验：世界模型不必从头想象地形" aria-hidden="true" inert>
+          <!-- 10 · Geometry in world models -->
+          <section class="slide accent-blue" id="slide-10" data-slide="10" data-title="Geometry is cheaper than imagination" data-group="03 · PPT frontier" data-time="16:25–18:20" data-watermark="B" aria-label="Geometry is cheaper than imagination" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">08</span><span class="eyebrow-rule"></span><span>PPT RADAR · B · GEOMETRY IN WORLD MODELS</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">几何先验：世界模型不必从头<span class="accent-text">“想象”地形</span></h2>
-              <p class="lead reveal d2">TGI / 3D TGI 与 Super Visual Mimic 都把已知几何变成查询，而不是让网络预测一切。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PPT THREAD B · GEOMETRY IN WORLD MODELS</span></div>
+              <h2 class="slide-title slide-title--md reveal d1"><span class="accent-text">Geometry</span> is cheaper than imagination</h2>
+              <p class="lead reveal d2">TGI / 3D TGI and Super Visual Mimic both query what is already known instead of making a network learn it.</p>
             </header>
             <div class="slide-body">
               <div class="compare-panels">
                 <article class="geom-card reveal d2">
-                  <h3>TGI：只学机器人对地形的响应 <small>ETH RSL · arXiv:2611.41771</small></h3>
-                  <p class="geom-sub">Terrain is known in simulation → query it.</p>
+                  <h3>TGI / 3D TGI <small>ETH RSL · arXiv:2611.41771</small></h3>
+                  <p class="geom-sub">Query geometry. Learn only the robot.</p>
                   <div class="geometry-graphic">
                     <div class="geometry-tile">
                       <svg viewBox="0 0 120 44" aria-hidden="true"><path d="M4 39h112M12 39V26h17v13M35 39V18h18v21M59 39V9h18v30M83 39V22h16v17M102 39V29h12v10" fill="none" stroke="#0e7b74" stroke-width="3"/><path d="M4 39h112" stroke="#162830" stroke-opacity=".3" stroke-width="1"/></svg>
@@ -1042,133 +531,130 @@
                       <strong>Overhang</strong>voxel SDF layer
                     </div>
                   </div>
-                  <ul class="bullets bullets--tight">
-                    <li><strong>查询代替生成：</strong>世界模型 f<sub>θ</sub> 只预测机器人状态；奖励、终止、观测都由可微地形查询 <span class="formula formula--sm">D(x) → (d, n)</span> 计算，模型不必学地形。</li>
-                    <li><strong>2.5D → 3D：</strong>G1 用高度查找走台阶 / 空隙 / 踏脚石；ANYmal-D 把高度图节点变成“柱子”，得到墙面法向；对 overhang 再加一层 5 cm voxel SDF，取两层中更近者。</li>
-                    <li><strong>接触力也在想象里：</strong>impulse WM 预测每个身体的接触力；在“支撑不足”的落脚点切断梯度，余下回报由 critic bootstrap，减少 falls。</li>
-                  </ul>
-                  <div class="callout reveal d4"><span class="callout-kicker">RESULTS · AGAINST PPO</span>同迭代数：G1（2.5D）<strong>6.1×</strong>、ANYmal-D（3D）<strong>4.9×</strong> 更快；最终课程用 <strong>10× fewer</strong> 仿真 transitions。成功率匹配或更高，但 humanoid 的 falls 仍较多。</div>
-                  <div class="card card--tight card--flat reveal d5" style="margin-top:11px">
-                    <p class="small" style="margin:0;color:var(--ink-2)"><strong>PPT 的“3D TGI”增量：</strong>它不是另一篇独立论文；是同一 arXiv 工作里的 ANYmal-D 3D column / G1 overhang-voxel 实例。PPT 的三张小图（sparse / columns / overhang）正好对应这三个地形查询。</p>
+                  <p class="card-text" style="font-size:22px;margin-bottom:12px">World model predicts robot state. Terrain queries supply <strong>rewards, support and perception</strong>.</p>
+                  <div class="stat-grid stat-grid--3">
+                    <div class="stat" style="box-shadow:none"><span class="stat-num stat-num--md">6.1×</span><span class="stat-label">faster · G1 2.5D</span></div>
+                    <div class="stat" style="box-shadow:none"><span class="stat-num stat-num--md">4.9×</span><span class="stat-label">faster · ANYmal-D 3D</span></div>
+                    <div class="stat" style="box-shadow:none"><span class="stat-num stat-num--md">10×</span><span class="stat-label">fewer sim transitions</span></div>
                   </div>
                 </article>
 
                 <article class="geom-card geom-card--blue reveal d3">
-                  <h3>Super Visual Mimic：学动力学，查询地形 <small>Yale / MIT · arXiv:2612.23596</small></h3>
-                  <p class="geom-sub">48 body-centric probes → φ(s) ∈ R<sup>192</sup>.</p>
+                  <h3>Super Visual Mimic <small>arXiv:2612.23596</small></h3>
+                  <p class="geom-sub">48 body-centric probes → 192-D φ(s).</p>
                   <div class="probe-row">
                     <figure class="media media--contain" style="aspect-ratio:16/9;background:#172a32">
-                      <img src="assets/images/svm_probes.webp" width="1440" height="810" alt="机器人身体碰撞体上的探针示意：探针以 25 cm 范围感知最近地形距离和法向。">
+                      <img src="assets/images/svm_probes.webp" width="1440" height="810" alt="Robot collision-body probes: each probe senses nearest terrain distance and normal within a 25 cm reach.">
                     </figure>
                     <div class="probe-copy">
                       <ul class="bullets bullets--tight">
-                        <li>探针位于 48 个碰撞球心 / capsule 端点；<strong>d<sub>p</sub></strong> 在 25 cm 处截断，<strong>n<sub>p</sub></strong> 转到根坐标系。</li>
-                        <li>每步由预测状态重算 φ，所以世界模型只需学<strong>机器人状态转移</strong>。</li>
+                        <li><strong>d<sub>p</sub></strong>: signed distance clipped at 25 cm.</li>
+                        <li><strong>n<sub>p</sub></strong>: surface normal in the root frame.</li>
+                        <li>Recomputed from every predicted state.</li>
                       </ul>
                     </div>
                   </div>
-                  <ul class="bullets bullets--tight" style="margin-top:9px">
-                    <li><strong>为什么比 height map 好：</strong>探针跟着身体部位走，覆盖 vertical surfaces 与手撑、膝碰；消融：探针 166.7 / 高度图 155.8 / 无地形 67.0（185 分制）。</li>
-                    <li><strong>与 TGI 的分工：</strong>SVM 的 visual policy 只看 depth rendering；probes 只给 world model 和 privileged critic。TGI 则把 terrain query 直接变成 perception / reward / termination。</li>
-                    <li><strong>渲染仍然昂贵：</strong>SVM 用 stop-gradient 截断 renderer 反向传播，并让 tracker 与 visual 共享 motor decoder、用 latent alignment 稳定训练。</li>
-                  </ul>
-                  <div class="callout reveal d5" style="margin-top:11px"><span class="callout-kicker">SHARED IDEA</span>把“已知的”（地形、碰撞几何）<strong>作为查询</strong>，把“要学的”（机器人动力学、接触响应）留给模型。换地形只需换查询函数，世界模型无需重新学习环境。</div>
+                  <div class="ablation" style="margin-top:10px">
+                    <div class="ablation-title">Why not a height map? <span>course score / 185</span></div>
+                    <div class="ablation-row"><span>Body-centric probes</span><span class="ablation-track"><span class="ablation-fill" style="--w:90.1%;--ar:var(--teal-rgb)"></span></span><span class="val" style="--ar:var(--teal-rgb)">166.7</span></div>
+                    <div class="ablation-row"><span>Height map</span><span class="ablation-track"><span class="ablation-fill" style="--w:84.2%;--ar:var(--blue-rgb)"></span></span><span class="val" style="--ar:var(--blue-rgb)">155.8</span></div>
+                    <div class="ablation-row"><span>No terrain input</span><span class="ablation-track"><span class="ablation-fill" style="--w:36.2%;--ar:var(--coral-rgb)"></span></span><span class="val" style="--ar:var(--coral-rgb)">67.0</span></div>
+                  </div>
+                  <div class="callout reveal d5" style="margin-top:11px"><span class="callout-kicker">SHARED IDEA</span>The world model learns dynamics; the geometry is a fast, accurate query.</div>
                 </article>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：Heyrman &amp; Hutter, <a href="https://arxiv.org/abs/2611.41771" target="_blank" rel="noopener">TGI, arXiv:2611.41771</a> §III；<a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">Super Visual Mimic, arXiv:2612.23596v1</a> §3.2；probe 图来自 Super Visual Mimic 项目页。</span>
-              <span class="foot-num">17 / 22</span>
+              <span class="foot-source">Heyrman &amp; Hutter, <em>TGI</em>, <a href="https://arxiv.org/abs/2611.41771" target="_blank" rel="noopener">arXiv:2611.41771</a> §III · <em>Super Visual Mimic</em>, <a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">arXiv:2612.23596v1</a> §3.2 · probe figure from the SVM project page. “3D TGI” is an instance in the same TGI paper.</span>
+              <span class="foot-num">10 / 13</span>
             </footer>
           </section>
 
-          <!-- 18 · Radar C -->
-          <section class="slide accent-gold" id="slide-18" data-slide="18" data-title="接触的多模态：从二值触觉到重心、力矩与世界模型梯度" data-group="04 · PPT 雷达" data-time="27:50–29:35" data-watermark="C" aria-label="接触的多模态：从二值触觉到重心、力矩与世界模型梯度" aria-hidden="true" inert>
+          <!-- 11 · Contact representation -->
+          <section class="slide accent-gold" id="slide-11" data-slide="11" data-title="Contact needs physics, not a yes/no bit" data-group="03 · PPT frontier" data-time="18:20–20:20" data-watermark="C" aria-label="Contact needs physics, not a yes or no bit" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">08</span><span class="eyebrow-rule"></span><span>PPT RADAR · C · WRENCH WM &amp; TACTILE COP</span></div>
-              <h2 class="slide-title slide-title--sm reveal d1">接触的多模态：从二值触觉，到<span class="accent-text">重心、力矩与世界模型梯度</span></h2>
-              <p class="lead reveal d2">Toccata 与 Beyond Binary 分别从控制学习和触觉表示两端，处理接触的不连续 / sim-to-real gap。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PPT THREAD C · WRENCH WM &amp; TACTILE COP</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">Contact needs physics, <span class="accent-text">not a yes/no bit</span></h2>
+              <p class="lead reveal d2">Two ways to give touch a richer, more transferable representation.</p>
             </header>
             <div class="slide-body">
               <div class="compare-panels">
                 <article class="compare-card compare-card--gold reveal d2">
                   <div class="compare-head"><h3>Beyond Binary</h3><span class="mini-venue">arXiv:2605.28812<br>ETH Zürich · UC Berkeley</span></div>
-                  <p class="compare-sub">CoP = 一个接触力向量 + 一个压力中心点</p>
+                  <p class="compare-sub">CoP = 3-D force + 3-D centre of pressure</p>
                   <figure class="media media--contain" style="aspect-ratio:1607/764;background:#fffdf8;margin-bottom:10px">
-                    <img src="assets/images/beyond_cop.jpg" width="1607" height="764" alt="Center-of-Pressure 示意：左侧显示三维接触力向量与接触中心点，右侧显示每个 taxel 的局部坐标系和方向。">
+                    <img src="assets/images/beyond_cop.jpg" width="1607" height="764" alt="Centre-of-Pressure: a force vector and contact centroid, with per-taxel local frames on the sensor.">
                   </figure>
                   <ul class="bullets bullets--tight">
-                    <li><strong>6 维物理量：</strong><span class="formula formula--sm">f<sub>cop</sub> ∈ R³，p<sub>cop</sub> ∈ R³</span>，都在 sensor frame 表达；用一条力矢量及一个合力作用点，保留接触的密度与物理含义。</li>
-                    <li><strong>校准：</strong>用 differentiable dynamics 学 taxel 朝向；<strong>不需要 ground-truth force 测量</strong>。这是让 raw taxel 阵列可跨仿真 / 真实迁移的关键。</li>
-                    <li><strong>实验：</strong>两个 blind（无视觉）接触任务：peg-in-hole insertion、ball balancing；Allegro 16-DoF + XELA uSkin；CoP 策略 zero-shot sim-to-real，优于 binary contact 与 raw taxel 基线。</li>
-                    <li><strong>涌现：</strong>学到的策略状态能隐式编码物体质量等任务相关物理属性；触觉不只是“碰到了没有”。</li>
+                    <li><strong>6-D physical signal:</strong> f<sub>cop</sub> ∈ R³ and p<sub>cop</sub> ∈ R³ in the sensor frame; calibrated with differentiable dynamics — no ground-truth force labels.</li>
+                    <li><strong>Blind tactile tasks:</strong> peg-in-hole insertion and ball balancing; zero-shot sim-to-real on Allegro + XELA uSkin, beating binary and raw-taxel baselines.</li>
                   </ul>
                 </article>
 
                 <article class="compare-card compare-card--blue reveal d3">
-                  <div class="compare-head"><h3>Toccata</h3><span class="mini-venue">arXiv:2612.06199v1<br>Dec 2026 · simulation-first</span></div>
-                  <p class="compare-sub">世界模型只通过 predicted contact wrench 移动物体</p>
-                  <div class="mini-flow" aria-label="Toccata 的世界模型流程">
-                    <div class="node"><strong>Action</strong>手指 / 手腕动作</div>
+                  <div class="compare-head"><h3>Toccata</h3><span class="mini-venue">arXiv:2612.06199v1<br>simulation-first</span></div>
+                  <p class="compare-sub">Learn through contact with a wrench world model</p>
+                  <div class="mini-flow" aria-label="Toccata world model: action, predicted contact wrench, Newton–Euler object state">
+                    <div class="node"><strong>Action</strong>hand + wrist</div>
                     <div class="join" aria-hidden="true">→</div>
-                    <div class="node"><strong>WM</strong>预测接触力矩 (F, τ)</div>
+                    <div class="node"><strong>WM</strong>contact wrench (F, τ)</div>
                     <div class="join" aria-hidden="true">→</div>
-                    <div class="node"><strong>Newton–Euler</strong>物体加速度 / 状态</div>
+                    <div class="node"><strong>Newton–Euler</strong>object state</div>
                   </div>
                   <ul class="bullets bullets--tight">
-                    <li><strong>洞察：</strong>接触前物体对手的梯度不可用，接触后梯度又会爆炸 / 消失；学习模型因平滑 contact 而提供可用梯度。<strong>object-conditioned WM</strong> 只让物体通过预测的 contact wrench 运动，再加 SDF 前接触引导。</li>
-                    <li><strong>规模：</strong>一个 reference-conditioned tracking policy 覆盖 <strong>1,425 条轨迹</strong>、50 个困难双手任务（Wuji hands，52 个手 / 腕关节）；从 20 → 1,425 条轨迹，zero-shot 成功率 13.5 → 17.6%。</li>
-                    <li><strong>效率：</strong>52.1% vs PPO 46.4%；最多 <strong>28× less compute</strong> 到 PPO 最终水平，<strong>72× faster fine-tuning</strong>。在同一个 WM 上把梯度换成 PPO，掉 <strong>19 个百分点</strong>——增益确实来自梯度，而不是模型容量。</li>
-                    <li><strong>诊断：</strong>phase-resolved gradient 在 5 个接触阶段都与 simulator 对齐（corrected cosine 0.59–0.89）。</li>
+                    <li><strong>Contact is smoothed:</strong> the object moves only through predicted contact wrenches; SDF guidance gives a gradient before contact.</li>
+                    <li><strong>Scale:</strong> one policy over 1,425 trajectories and 50 hard bimanual tasks.</li>
+                    <li><strong>Efficiency:</strong> 52.1% vs 46.4% for PPO; up to 28× less training compute; 72× faster fine-tuning.</li>
+                    <li><strong>Gradients matter:</strong> PPO on the same world model loses 19 percentage points.</li>
                   </ul>
-                  <div class="callout callout--warn reveal d5" style="margin-top:10px"><span class="callout-kicker">BOUNDARY</span>Beyond Binary 是 blind、两任务的 sim-to-real；Toccata 主要是仿真 pre-training。把“触觉 / 力矩”接入大模型并完成实机部署，仍是下一段工作。</div>
+                  <div class="callout callout--warn reveal d5" style="margin-top:10px"><span class="callout-kicker">SCOPE</span>Beyond Binary is blind and two-task; Toccata is simulation-first. Real-world tactile VLA loops remain open.</div>
                 </article>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：Pan, Coros, Malik &amp; Lin, <a href="https://arxiv.org/abs/2605.28812" target="_blank" rel="noopener">Beyond Binary, arXiv:2605.28812</a>（CC BY 4.0）；Zang et al., <a href="https://arxiv.org/abs/2612.06199" target="_blank" rel="noopener">Toccata, arXiv:2612.06199v1</a>；CoP 图来自 <a href="https://mpan31415.github.io/tactile_rep/" target="_blank" rel="noopener">Beyond Binary 项目页</a>。</span>
-              <span class="foot-num">18 / 22</span>
+              <span class="foot-source">Pan, Coros, Malik &amp; Lin, <em>Beyond Binary</em>, <a href="https://arxiv.org/abs/2605.28812" target="_blank" rel="noopener">arXiv:2605.28812</a> (CC BY 4.0) · Zang et al., <em>Toccata</em>, <a href="https://arxiv.org/abs/2612.06199" target="_blank" rel="noopener">arXiv:2612.06199v1</a> · CoP figure from the Beyond Binary project page.</span>
+              <span class="foot-num">11 / 13</span>
             </footer>
           </section>
 
-          <!-- 19 · Radar D -->
-          <section class="slide accent-teal" id="slide-19" data-slide="19" data-title="4D HOI 数据：入口变宽后，清洗与物理接地成为主角" data-group="04 · PPT 雷达" data-time="29:35–31:20" data-watermark="D" aria-label="4D HOI 数据：入口变宽后，清洗与物理接地成为主角" aria-hidden="true" inert>
+          <!-- 12 · 4D HOI data -->
+          <section class="slide accent-teal" id="slide-12" data-slide="12" data-title="From human motion to robot-ready data" data-group="03 · PPT frontier" data-time="20:20–22:35" data-watermark="D" aria-label="From human motion to robot-ready data" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">08</span><span class="eyebrow-rule"></span><span>PPT RADAR · D · 4D HOI DATA &amp; CLEANING</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">4D HOI 数据：入口变宽后，<span class="accent-text">清洗与物理接地</span>成为主角</h2>
-              <p class="lead reveal d2">从人类动捕 / 视频 / 文本生成到可训练监督，中间有四道工序：重定向 → 捕捉标注 → 修复接地 → 训练。</p>
+              <div class="eyebrow reveal"><span class="eyebrow-num">03</span><span class="eyebrow-rule"></span><span>PPT THREAD D · 4D HOI DATA &amp; CLEANING</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">From human motion to <span class="accent-text">robot-ready data</span></h2>
+              <p class="lead reveal d2">More hours only help after retargeting, annotation, contact and embodiment are fixed.</p>
             </header>
             <div class="slide-body">
-              <div class="data-flow-label reveal d2"><span></span>从 human reference 到 robot-ready supervision</div>
+              <div class="data-flow-label reveal d2"><span></span>RETARGET　→　CAPTURE　→　GROUND　→　RECORD</div>
               <div class="data-cards">
                 <article class="data-card reveal d3">
-                  <div class="data-card-media"><span class="corner-tag">EMR · RETARGET</span><img src="assets/images/emr_cover.jpg" width="2400" height="1000" alt="EMR 重定向结果：许多人体与机器人形态摆成 EMR 字母，底部一排灵巧手抓持物体。"></div>
+                  <div class="data-card-media"><span class="corner-tag">EMR · RETARGET</span><img src="assets/images/emr_cover.jpg" width="2400" height="1000" alt="EMR retargeting collage: many human and robot figures arranged to spell EMR, and a row of dexterous hands."></div>
                   <div class="data-card-body">
-                    <h3>EMR</h3><p class="data-role">统一 CPU 重定向：迁移得动，还要不穿模</p>
-                    <p>locomotion / dexterous hands / whole-body HOI 共用一套约束运动学优化。离线预计算轻量 geometric proxies，并用固定大小 pruning 控制预算，避免在线 mesh collision 查询。</p>
-                    <span class="data-stat">8–600× faster than contact-aware baselines<span>1,302–1,823 FPS locomotion · G1/H2 · Sharpa Wave / Dex5-1</span></span>
+                    <h3>EMR</h3><p class="data-role">Make motion feasible</p>
+                    <p>Unified CPU retargeting for bodies, hands and human–object interaction.</p>
+                    <span class="data-stat">8–600× faster<span>than contact-aware baselines</span></span>
                   </div>
                 </article>
                 <article class="data-card reveal d4">
-                  <div class="data-card-media"><span class="corner-tag">FORM-HOI · CAPTURE</span><img src="assets/images/formhoi_hero.webp" width="1920" height="1080" alt="FORM-HOI 可视化：蓝色人体与橙色物体以及白色机器人，展示多个人体—物体交互场景。"></div>
+                  <div class="data-card-media"><span class="corner-tag">FORM-HOI · CAPTURE</span><img src="assets/images/formhoi_hero.webp" width="1920" height="1080" alt="FORM-HOI visual: blue humans, orange objects and white robots interacting across many object categories."></div>
                   <div class="data-card-body">
-                    <h3>FORM-HOI</h3><p class="data-role">无标记的 4D 捕捉 + 自动标注</p>
-                    <p>43.6 h、50 人、96 物体 / 77 类；4 路立体相机。SAM3D-Body 预测人体，FoundationStereo + FoundationPose 估计物体 6-DoF；自动质量检查后只做轻量人工审阅。</p>
-                    <span class="data-stat">0.96 cm / 0.25 cm vs mocap<span>human / object surface error · 9,474 frames · retarget to G1</span></span>
+                    <h3>FORM-HOI</h3><p class="data-role">Measure at scale</p>
+                    <p>43.6 h of markerless 4D human–object interaction from four stereo cameras.</p>
+                    <span class="data-stat">0.96 / 0.25 cm<span>human / object error vs mocap</span></span>
                   </div>
                 </article>
                 <article class="data-card reveal d5">
-                  <div class="data-card-media data-card-media--light"><span class="corner-tag">UPMIMIC · GROUND</span><img src="assets/images/upmimic_hero.jpg" width="1920" height="778" alt="UpMimic 的白色人形机器人，在白色背景前分别推动绿色箱体、操作洗衣机、打开深色柜子。"></div>
+                  <div class="data-card-media data-card-media--light"><span class="corner-tag">UPMIMIC · GROUND</span><img src="assets/images/upmimic_hero.jpg" width="1920" height="778" alt="UpMimic: a white humanoid interacts with a green bin, a washing machine and a dark cabinet."></div>
                   <div class="data-card-body">
-                    <h3>UpMimic</h3><p class="data-role">把异构含噪参考变成物理可执行交互</p>
-                    <p>一个 shape-conditioned policy：用 interaction features、bounded reference corrections 和物体相对的 grasp targets，在仿真中修复错误接触、缺失手指关节，并泛化到不同体型 / 物体。</p>
-                    <span class="data-stat">90.1% / 89.7% / 70.0%<span>held-out captured / text-to-motion / video-to-motion</span></span>
+                    <h3>UpMimic</h3><p class="data-role">Repair &amp; execute</p>
+                    <p>One shape-conditioned policy repairs noisy references in simulation.</p>
+                    <span class="data-stat">90.1% held-out<span>89.7% text · 70.0% video</span></span>
                   </div>
                 </article>
                 <article class="data-card reveal d6">
                   <div class="data-card-media">
-                    <span class="corner-tag">ROBOWRIST-1K · REAL</span>
-                    <svg viewBox="0 0 500 142" role="img" aria-label="RoboWrist-1k 采集装置示意：六个头部相机与两个腕部相机">
+                    <span class="corner-tag">ROBOWRIST-1K · RECORD</span>
+                    <svg viewBox="0 0 500 142" role="img" aria-label="RoboWrist-1k capture rig: six head cameras plus two wrist cameras with metric 3D hand tracking">
                       <defs><radialGradient id="rwbg" cx=".28" cy=".24" r=".85"><stop offset="0" stop-color="#254e5c"/><stop offset="1" stop-color="#10262e"/></radialGradient></defs>
                       <rect width="500" height="142" fill="url(#rwbg)"/>
                       <g fill="none" stroke="#f6f0e3" stroke-opacity=".42" stroke-width="1.3">
@@ -1187,147 +673,52 @@
                     </svg>
                   </div>
                   <div class="data-card-body">
-                    <h3>RoboWrist-1k</h3><p class="data-role">真实、双手、腕部视角的大规模示范</p>
-                    <p>BitRobot + GroundedSI：1,000 h 真实双手作业、93,143 episodes；6 摄像头 RoboCap 头部装置 + 2 个腕部相机；附度量级 3D 头部 / 手部追踪与时间戳任务步骤。</p>
-                    <span class="data-stat">≈100K episodes · 1,000+ tasks<span>小企业 / 工坊真实场景 · 腕部相机补足抓取细节</span></span>
+                    <h3>RoboWrist-1k</h3><p class="data-role">Record the real thing</p>
+                    <p>Real bimanual work in small businesses and workshops.</p>
+                    <span class="data-stat">1,000 h · ~93k episodes<span>6 head + 2 wrist cameras</span></span>
                   </div>
                 </article>
               </div>
-              <div class="callout reveal d7" style="margin-top:12px"><span class="callout-kicker">WHY IT MATTERS · 数据不是“越多越好”</span>EMR 解决<strong>可行性</strong>，FORM-HOI 解决<strong>可测量性</strong>，UpMimic 解决<strong>可执行性</strong>，RoboWrist-1k 解决<strong>覆盖与真实接触视角</strong>。retarget 误差、接触不可行、标注噪声会直接决定“小时数”能否变成策略能力。</div>
+              <div class="callout reveal d7" style="margin-top:12px"><span class="callout-kicker">DATA IS AN ENGINE, NOT A NUMBER</span>EMR fixes <strong>feasibility</strong> · FORM-HOI fixes <strong>measurement</strong> · UpMimic fixes <strong>physical grounding</strong> · RoboWrist-1k fixes <strong>real wrist coverage</strong>.</div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">来源：EMR <a href="https://arxiv.org/abs/2612.03948" target="_blank" rel="noopener">arXiv:2612.03948</a>；FORM-HOI <a href="https://arxiv.org/abs/2612.15683" target="_blank" rel="noopener">arXiv:2612.15683v2</a>；UpMimic <a href="https://arxiv.org/abs/2612.17239" target="_blank" rel="noopener">arXiv:2612.17239</a>；RoboWrist-1k 数据集卡 / BitRobot · GroundedSI 发布（2026-12-15/16）。图：各项目页。</span>
-              <span class="foot-num">19 / 22</span>
+              <span class="foot-source">EMR <a href="https://arxiv.org/abs/2612.03948" target="_blank" rel="noopener">arXiv:2612.03948</a> · FORM-HOI <a href="https://arxiv.org/abs/2612.15683" target="_blank" rel="noopener">arXiv:2612.15683v2</a> · UpMimic <a href="https://arxiv.org/abs/2612.17239" target="_blank" rel="noopener">arXiv:2612.17239</a> · RoboWrist-1k dataset card / GroundedSI · BitRobot (Dec 2026). Figures from the project pages.</span>
+              <span class="foot-num">12 / 13</span>
             </footer>
           </section>
 
-          <!-- 20 · 开放问题 -->
-          <section class="slide accent-coral" id="slide-20" data-slide="20" data-title="五个尚未闭合的环" data-group="05 · 讨论" data-time="31:20–33:30" data-watermark="?" aria-label="五个尚未闭合的环" aria-hidden="true" inert>
+          <!-- 13 · Closing -->
+          <section class="slide slide--closing accent-teal" id="slide-13" data-slide="13" data-title="Take away three ideas — then argue with them" data-group="04 · Discussion" data-time="22:35–25:00" data-watermark="END" role="group" aria-roledescription="slide" aria-label="Take away three ideas, then argue with them" aria-hidden="true" inert>
             <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">09</span><span class="eyebrow-rule"></span><span>OPEN PROBLEMS · 组会讨论</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">五个尚未闭合的<span class="accent-text">环</span></h2>
-              <p class="lead reveal d2">把论文里的问号带回组会：这些是下一阶段最值得做、也最容易被漂亮 demo 掩盖的问题。</p>
-            </header>
-            <div class="slide-body">
-              <div class="gap-grid">
-                <article class="gap-card reveal d2">
-                  <div class="gap-top"><span class="gap-kicker">CONTACT</span><span class="gap-index">01</span></div>
-                  <h3>触觉如何进大模型</h3>
-                  <p>主策略仍多是 visual + proprio；CoP / wrench 如何进入 VLA 的预训练与部署？是学一个更密的接触表示，还是把触觉留在 S0 做反射？</p>
-                </article>
-                <article class="gap-card reveal d3">
-                  <div class="gap-top"><span class="gap-kicker">WORLD MODEL</span><span class="gap-index">02</span></div>
-                  <h3>想象的梯度可信吗</h3>
-                  <p>在地形 OOD、接触不连续、长时程误差累积下，world model 的想象还会给出正确梯度吗？怎样度量它的校准与失败模式？</p>
-                </article>
-                <article class="gap-card reveal d4">
-                  <div class="gap-top"><span class="gap-kicker">INTERFACE</span><span class="gap-index">03</span></div>
-                  <h3>接口能跨本体吗</h3>
-                  <p>目标位姿、intention token、policy query 能否跨本体 / 任务复用？谁来决定抽象粒度：人设计，还是让数据自己长出来？</p>
-                </article>
-                <article class="gap-card reveal d5">
-                  <div class="gap-top"><span class="gap-kicker">SUPERVISION</span><span class="gap-index">04</span></div>
-                  <h3>监督真的可验证吗</h3>
-                  <p>agent 写的 check 可能被策略利用；封闭模拟里的成功，如何对应开放世界的任务成功？怎样审计“看着对”的奖励？</p>
-                </article>
-                <article class="gap-card reveal d6">
-                  <div class="gap-top"><span class="gap-kicker">EVALUATION</span><span class="gap-index">05</span></div>
-                  <h3>怎么比较不同路线</h3>
-                  <p>数据、算力、重试次数、基线都不同；该报告什么 held-out 指标、失败分析与真实 trial 分母，才让结果可复现、可比较？</p>
-                </article>
-                <article class="gap-card gap-card--discuss reveal d7">
-                  <div class="gap-top"><span class="gap-kicker">DISCUSSION</span><span class="gap-index">06</span></div>
-                  <h3>带回组会的三问</h3>
-                  <ul class="discuss-list">
-                    <li>如果只做一件事：把触觉接入 S0，还是把 verifier 做扎实？</li>
-                    <li>下一代数据入口，会是人类视频、仿真，还是 coding agent？</li>
-                    <li>我们的项目最该押哪一个“接口”？为什么？</li>
-                  </ul>
-                </article>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">问题由作者基于五篇主线与 PPT 前沿线索综合提出；用于组会讨论，不构成领域共识。</span>
-              <span class="foot-num">20 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 21 · Closing -->
-          <section class="slide slide--closing accent-teal" id="slide-21" data-slide="21" data-title="把问题带走，而不是把结论封死" data-group="05 · 讨论" data-time="33:30–34:30" data-watermark="END" role="group" aria-label="把问题带走，而不是把结论封死" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">10</span><span class="eyebrow-rule"></span><span>TAKE-HOME · 带走三件事</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">把问题带走，<span class="accent-text">而不是把结论封死</span></h2>
+              <div class="eyebrow reveal"><span class="eyebrow-num">04</span><span class="eyebrow-rule"></span><span>TAKEAWAYS &amp; DISCUSSION</span></div>
+              <h2 class="slide-title slide-title--md reveal d1">Take away three ideas — <span class="accent-text">then argue with them</span></h2>
             </header>
             <div class="slide-body">
               <div class="closing-wrap">
                 <div class="closing-copy">
-                  <p class="closing-quote reveal d2">具身智能的下一段进展，<br>可能不来自更大的单模型，<br>而来自<em>更好的接口</em>。</p>
-                  <p class="closing-sub reveal d3">把任务压成可追踪的目标；把物理写进可查询的几何与验证；把未来蒸馏成部署时可带走的能力。</p>
-                  <div class="closing-signoff reveal d4"><span class="line" aria-hidden="true"></span><span>谢谢 · 欢迎讨论　｜　2026.12.22 · Literature Update</span></div>
+                  <p class="closing-quote reveal d2">The next gain is less about a bigger model,<br>and more about <em>better interfaces</em>.</p>
+                  <p class="closing-sub reveal d3"><strong>Discuss:</strong> Where should touch enter — S0 reflex or policy representation? When can a learned world model be trusted through contact? How do we verify success without gaming?</p>
+                  <div class="closing-signoff reveal d4"><span class="line" aria-hidden="true"></span><span>Thank you · questions &amp; discussion　｜　22 December 2026</span></div>
                 </div>
                 <div class="closing-list">
                   <article class="closing-item reveal d3">
                     <span class="num">01</span>
-                    <div><h3>把任务压成可追踪的目标</h3><p>Object-centric goal poses / intention tokens：让泛化发生在表示上，而不是靠记住每件物体。</p></div>
+                    <div><h3>Choose the abstraction</h3><p>Goal poses, terrain probes, intention tokens, policy queries: give the policy the variables that matter.</p></div>
                   </article>
                   <article class="closing-item reveal d4">
                     <span class="num">02</span>
-                    <div><h3>把物理写进可查询的几何与验证</h3><p>Terrain probes / contact wrench / CoP / executable checks：把已知的变成约束，把要学的留给模型。</p></div>
+                    <div><h3>Train rich, deploy lean</h3><p>Privileged state, depth, contact and code can teach — then vanish at deployment.</p></div>
                   </article>
                   <article class="closing-item reveal d5">
                     <span class="num">03</span>
-                    <div><h3>把未来蒸馏成部署时可带走的 latent</h3><p>Query alignment / teacher-student：训练时用更富的信息，部署时留更轻的策略。</p></div>
+                    <div><h3>Put physics in the loop</h3><p>Queries, SDFs, wrenches, CoPs and executable checks make learning and evaluation more honest.</p></div>
                   </article>
                 </div>
               </div>
             </div>
             <footer class="slide-foot">
-              <span class="foot-source">本页是作者的整合判断；完整论证、参考文献、口径校正与图片来源见本地综述文档与仓库 README。</span>
-              <span class="foot-num">21 / 22</span>
-            </footer>
-          </section>
-
-          <!-- 22 · 参考文献 -->
-          <section class="slide accent-teal" id="slide-22" data-slide="22" data-title="阅读清单与证据等级" data-group="05 · 讨论" data-time="34:30–35:00" data-watermark="REF" aria-label="阅读清单与证据等级" aria-hidden="true" inert>
-            <header class="slide-head">
-              <div class="eyebrow reveal"><span class="eyebrow-num">APPENDIX</span><span class="eyebrow-rule"></span><span>READING LIST &amp; SOURCES</span></div>
-              <h2 class="slide-title slide-title--md reveal d1">阅读清单与<span class="accent-text">证据等级</span></h2>
-              <p class="lead reveal d2">链接均于 2026-12-22 访问。带 arXiv / 项目报告 / 技术报告的性质不同，阅读时应先看证据等级，再看数字。</p>
-            </header>
-            <div class="slide-body">
-              <div class="refs-grid">
-                <div class="refs-col reveal d2">
-                  <h3>Primary five · 五篇主线</h3>
-                  <ol class="ref-list">
-                    <li class="ref-item"><span class="ref-num">01</span><div><a href="https://arxiv.org/abs/2602.16863" target="_blank" rel="noopener">SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation</a><span class="ref-meta">Kedia, Lum, Bohg &amp; Liu · RSS 2026 · arXiv:2602.16863</span></div></li>
-                    <li class="ref-item"><span class="ref-num">02</span><div><a href="https://arxiv.org/abs/2612.23596" target="_blank" rel="noopener">Super Visual Mimic: Learning Perceptive Humanoid Control in Hours</a><span class="ref-meta">Liu et al. · arXiv:2612.23596v1 · 2026-12-15</span></div></li>
-                    <li class="ref-item"><span class="ref-num">03</span><div><a href="https://nvlabs.github.io/SuperSONIC/" target="_blank" rel="noopener">SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation</a><span class="ref-meta">NVIDIA GEAR · 技术报告 / 项目页 · 2026-12</span></div></li>
-                    <li class="ref-item"><span class="ref-num">04</span><div><a href="https://dextutor.github.io/" target="_blank" rel="noopener">DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies</a><span class="ref-meta">Cao, Li, Choi et al. · 项目报告 · 2026-12-19</span></div></li>
-                    <li class="ref-item"><span class="ref-num">05</span><div><a href="https://arxiv.org/abs/2611.11166" target="_blank" rel="noopener">DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight</a><span class="ref-meta">Chen et al. · arXiv:2611.11166v2 · 2026-11-10</span></div></li>
-                  </ol>
-                  <div class="callout" style="margin-top:17px;font-size:21px"><span class="callout-kicker">READING ORDER · 建议读法</span>先读 <strong>SimToolReal</strong>（object-centric 最小闭环）→ <strong>Super Visual Mimic</strong>（WM + 几何）→ <strong>DexForesight</strong>（WM 作为表征老师）→ <strong>DexTutor</strong>（监督的另一种入口）→ <strong>SuperSONIC</strong>（系统集成）。四篇 preprint / report + 一篇期刊；先看方法图，再看 ablation 与 failure analysis。</div>
-                </div>
-
-                <div class="refs-col reveal d3">
-                  <h3>PPT frontier · 延伸阅读</h3>
-                  <ol class="ref-list ref-list--compact ref-list--grid">
-                    <li class="ref-item"><span class="ref-num">06</span><div><a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener">SONIC</a><span class="ref-meta">Science Robotics 11(117), 2026 · arXiv:2511.07820</span></div></li>
-                    <li class="ref-item"><span class="ref-num">07</span><div><a href="https://arxiv.org/abs/2611.41771" target="_blank" rel="noopener">TGI / 3D TGI</a><span class="ref-meta">Terrain-Grounded Imagination · Heyrman &amp; Hutter · ETH RSL · arXiv:2611.41771</span></div></li>
-                    <li class="ref-item"><span class="ref-num">08</span><div><a href="https://arxiv.org/abs/2612.06199" target="_blank" rel="noopener">Toccata</a><span class="ref-meta">Dexterous hand–object tracking with physics gradients · arXiv:2612.06199v1</span></div></li>
-                    <li class="ref-item"><span class="ref-num">09</span><div><a href="https://arxiv.org/abs/2605.28812" target="_blank" rel="noopener">Beyond Binary</a><span class="ref-meta">Physics-grounded contact representation · arXiv:2605.28812 · CC BY 4.0</span></div></li>
-                    <li class="ref-item"><span class="ref-num">10</span><div><a href="https://arxiv.org/abs/2612.03948" target="_blank" rel="noopener">EMR</a><span class="ref-meta">Efficient motion retargeting · arXiv:2612.03948</span></div></li>
-                    <li class="ref-item"><span class="ref-num">11</span><div><a href="https://arxiv.org/abs/2612.15683" target="_blank" rel="noopener">FORM-HOI</a><span class="ref-meta">Large-scale 4D HOI dataset · NVIDIA · arXiv:2612.15683v2</span></div></li>
-                    <li class="ref-item"><span class="ref-num">12</span><div><a href="https://arxiv.org/abs/2612.17239" target="_blank" rel="noopener">UpMimic</a><span class="ref-meta">Unified physical grounding · arXiv:2612.17239</span></div></li>
-                    <li class="ref-item"><span class="ref-num">13</span><div><a href="https://huggingface.co/datasets/groundedsi/RoboWrist-1k" target="_blank" rel="noopener">RoboWrist-1k</a><span class="ref-meta">Metric egocentric wrist-camera dataset · GroundedSI / BitRobot</span></div></li>
-                    <li class="ref-item"><span class="ref-num">14</span><div><a href="https://www.sharpa.com/pages/craftnet" target="_blank" rel="noopener">Sharpa CraftNet</a><span class="ref-meta">Hierarchical VTLA · Sharpa Robotics · S0 ≈100 Hz</span></div></li>
-                  </ol>
-                  <div class="refs-bottom" style="margin-top:auto"><span>图片：各官方项目页与论文，仅作组会学术展示。</span><span>全部来源与许可说明见 README。</span></div>
-                </div>
-              </div>
-            </div>
-            <footer class="slide-foot">
-              <span class="foot-source">证据等级：<a href="https://arxiv.org/abs/2602.16863" target="_blank" rel="noopener">SimToolReal</a> 为 RSS 2026；SONIC 为 Science Robotics 2026；其余主线为 arXiv / 技术报告 / 项目报告；PPT 延伸项多为 arXiv 预印本或数据集发布。</span>
-              <span class="foot-num">22 / 22</span>
+              <span class="foot-source">Synthesis of the five primary papers and the PPT frontier threads. Full references, source links and media credits: README.</span>
+              <span class="foot-num">13 / 13</span>
             </footer>
           </section>
 
@@ -1335,7 +726,7 @@
       </div>
     </main>
 
-    <div class="progress" id="progress" role="progressbar" aria-label="幻灯片进度" aria-valuemin="1" aria-valuemax="22" aria-valuenow="1">
+    <div class="progress" id="progress" role="progressbar" aria-label="Slide progress" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1">
       <div class="progress-fill" id="progress-fill"></div>
     </div>
   </div>
@@ -1344,16 +735,16 @@
     <div class="toc-panel">
       <div class="toc-head">
         <div>
-          <span class="toc-eyebrow">Contents · <span id="toc-count">22</span> slides</span>
-          <h2 class="toc-title" id="toc-title">报告目录</h2>
-          <p class="toc-sub">按 <kbd>↑</kbd> <kbd>↓</kbd> 选择，<kbd>Enter</kbd> 跳转；<kbd>Esc</kbd> 关闭。</p>
+          <span class="toc-eyebrow">Contents · <span id="toc-count">13</span> slides</span>
+          <h2 class="toc-title" id="toc-title">Contents</h2>
+          <p class="toc-sub">Use <kbd>↑</kbd> <kbd>↓</kbd> to choose and <kbd>Enter</kbd> to jump; <kbd>Esc</kbd> closes.</p>
         </div>
-        <button class="toc-close" id="toc-close" type="button" aria-label="关闭目录">
+        <button class="toc-close" id="toc-close" type="button" aria-label="Close contents">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </div>
       <div class="toc-list" id="toc-list"></div>
-      <div class="toc-foot"><span><kbd>T</kbd> 目录　<kbd>F</kbd> 全屏　<kbd>←</kbd> <kbd>→</kbd> 翻页</span><span>2026.12.22 · Literature Update</span></div>
+      <div class="toc-foot"><span><kbd>T</kbd> contents　<kbd>F</kbd> fullscreen　<kbd>←</kbd> <kbd>→</kbd> navigate</span><span>22 Dec 2026 · Literature Update</span></div>
     </div>
   </dialog>
 
