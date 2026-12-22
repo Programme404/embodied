@@ -1989,9 +1989,10 @@ svg {
   box-shadow: var(--shadow-card);
 }
 
-.theme-band:nth-child(2) { --theme-rgb: var(--blue-rgb); }
-.theme-band:nth-child(3) { --theme-rgb: var(--coral-rgb); }
-.theme-band:nth-child(4) { --theme-rgb: var(--gold-rgb); }
+.theme-band:nth-child(1) { --theme-rgb: var(--gold-rgb); }
+.theme-band:nth-child(2) { --theme-rgb: var(--violet-rgb); }
+.theme-band:nth-child(3) { --theme-rgb: var(--blue-rgb); }
+.theme-band:nth-child(4) { --theme-rgb: var(--teal-rgb); }
 
 .theme-num {
   display: grid;
@@ -2012,7 +2013,7 @@ svg {
   font-weight: 700;
   line-height: 1.18;
   letter-spacing: -0.025em;
-  color: var(--ink);
+  color: rgb(var(--theme-rgb));
 }
 
 .theme-title small {
