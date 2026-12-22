@@ -1875,6 +1875,116 @@ svg {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+/* Four PPT themes on the opening map */
+.theme-bands {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  height: auto;
+  justify-content: flex-start;
+}
+
+.theme-band {
+  --theme-rgb: var(--teal-rgb);
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1.12fr) minmax(0, 1.3fr) 190px;
+  align-items: center;
+  gap: 19px;
+  min-height: 123px;
+  padding: 17px 22px 17px 17px;
+  border: 1px solid rgba(var(--theme-rgb), 0.27);
+  border-radius: 22px;
+  background: linear-gradient(105deg, rgba(251, 249, 243, 0.9), rgba(var(--theme-rgb), 0.075));
+  box-shadow: var(--shadow-card);
+}
+
+.theme-band:nth-child(2) { --theme-rgb: var(--blue-rgb); }
+.theme-band:nth-child(3) { --theme-rgb: var(--coral-rgb); }
+.theme-band:nth-child(4) { --theme-rgb: var(--gold-rgb); }
+
+.theme-num {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  border-radius: 16px;
+  background: rgba(var(--theme-rgb), 0.11);
+  font-family: var(--font-display);
+  font-size: 37px;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  color: rgb(var(--theme-rgb));
+}
+
+.theme-title {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.theme-title small {
+  display: block;
+  margin-top: 5px;
+  font-family: var(--font-latin);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.theme-works {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 8px;
+}
+
+.theme-works .chip {
+  font-size: 18px;
+}
+
+.theme-key {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding-left: 16px;
+  border-left: 1px solid rgba(var(--theme-rgb), 0.2);
+  text-align: right;
+}
+
+.theme-key strong {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.13;
+  color: rgb(var(--theme-rgb));
+}
+
+.theme-key span {
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.geometry-tile svg {
+  height: 64px;
+  margin-bottom: 6px;
+}
+
+.geometry-tile {
+  padding: 13px 9px 11px;
+  font-size: 16px;
+}
+
+.geometry-tile strong {
+  font-size: 19px;
+}
+
 .bottom-note {
   display: flex;
   align-items: center;
