@@ -314,6 +314,9 @@
   function wireVideoToggle() {
     slides.forEach(function (slide) {
       slide.querySelectorAll("video").forEach(function (video) {
+        if (video.hasAttribute("controls")) {
+          return;
+        }
         video.addEventListener("click", function () {
           if (video.paused) {
             var promise = video.play();
@@ -323,6 +326,74 @@
           } else {
             video.pause();
           }
+        });
+      });
+    });
+  }
+
+  /* Demo galleries: one native-control player per slide + local clip buttons. */
+  function initVideoGalleries() {
+    var galleries = document.querySelectorAll(".video-gallery");
+    Array.prototype.forEach.call(galleries, function (gallery) {
+      var video = gallery.querySelector("video.gallery-main");
+      var buttons = Array.prototype.slice.call(gallery.querySelectorAll(".clip-btn"));
+      if (!video || !buttons.length) {
+        return;
+      }
+
+      function selectClip(button, shouldPlay) {
+        buttons.forEach(function (item) {
+          item.setAttribute("aria-pressed", item === button ? "true" : "false");
+        });
+        var src = button.getAttribute("data-src");
+        if (src && video.getAttribute("src") !== src) {
+          try {
+            video.pause();
+          } catch (error) {
+            /* no-op */
+          }
+          video.setAttribute("src", src);
+          var poster = button.getAttribute("data-poster");
+          if (poster) {
+            video.setAttribute("poster", poster);
+          }
+          video.setAttribute("aria-label", button.getAttribute("data-label") || button.textContent.trim());
+          video.load();
+          var titleEl = gallery.querySelector("[data-gallery-caption]");
+          if (titleEl) {
+            titleEl.textContent = button.getAttribute("data-caption") || "";
+          }
+          var metaEl = gallery.querySelector("[data-gallery-meta]");
+          if (metaEl) {
+            metaEl.textContent = button.getAttribute("data-meta") || "";
+          }
+        } else if (src) {
+          try {
+            video.currentTime = 0;
+          } catch (error) {
+            /* metadata may not be loaded yet */
+          }
+        }
+        if (shouldPlay) {
+          video.muted = true;
+          video.playsInline = true;
+          if (reducedMotion && reducedMotion.matches) {
+            return;
+          }
+          try {
+            var promise = video.play();
+            if (promise && typeof promise.catch === "function") {
+              promise.catch(function () {});
+            }
+          } catch (error) {
+            /* Native controls remain available. */
+          }
+        }
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          selectClip(button, true);
         });
       });
     });
@@ -567,6 +638,7 @@
   });
   counterTotal.textContent = String(total);
   progress.setAttribute("aria-valuemax", String(total));
+  initVideoGalleries();
   wireVideoToggle();
   fitStage();
 
