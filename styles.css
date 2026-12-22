@@ -4207,7 +4207,7 @@ svg {
 
 .toc-item {
   display: grid;
-  grid-template-columns: 35px minmax(0, 1fr) auto;
+  grid-template-columns: 35px minmax(0, 1fr);
   gap: 10px;
   align-items: center;
   width: 100%;
@@ -4247,14 +4247,6 @@ svg {
   font-weight: 600;
   line-height: 1.33;
   color: var(--ink);
-}
-
-.toc-time {
-  font-family: var(--font-latin);
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--faint);
-  white-space: nowrap;
 }
 
 .toc-foot {

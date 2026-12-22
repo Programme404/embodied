@@ -178,14 +178,8 @@
       title.className = "toc-item-title";
       title.textContent = slideTitle(slide);
 
-      var time = document.createElement("span");
-      time.className = "toc-time";
-      time.textContent = slide.getAttribute("data-time") || "";
-      time.setAttribute("aria-hidden", "true");
-
       button.appendChild(number);
       button.appendChild(title);
-      button.appendChild(time);
       button.addEventListener("click", function () {
         var target = parseInt(button.getAttribute("data-index"), 10);
         closeContents(false);
