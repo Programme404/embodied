@@ -886,6 +886,28 @@ svg {
   color: #e7efe8;
 }
 
+.core-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fffdf7;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.11em;
+  white-space: nowrap;
+}
+
+.core-chip--ghost {
+  border: 1px solid rgba(var(--accent-rgb), 0.3);
+  background: rgba(var(--accent-rgb), 0.09);
+  color: var(--accent);
+}
+
 .chip {
   display: inline-flex;
   align-items: center;
@@ -1383,6 +1405,26 @@ svg {
   font-weight: 700;
 }
 
+.hero-progress {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: -8px 0 17px;
+  font-family: var(--font-display);
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--teal);
+}
+
+.hero-progress .plus {
+  font-family: var(--font-math);
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: 500;
+}
+
 .title-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1491,9 +1533,9 @@ svg {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 246px;
-  height: 246px;
-  padding: 20px;
+  width: 218px;
+  height: 218px;
+  padding: 16px;
   border: 1px solid rgba(var(--teal-rgb), 0.35);
   border-radius: 50%;
   background: rgba(251, 249, 243, 0.8);
@@ -1538,7 +1580,7 @@ svg {
 .orbit-center .cn {
   display: block;
   margin-top: 7px;
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.36;
   color: var(--ink-2);
 }
@@ -1595,11 +1637,10 @@ svg {
   color: var(--muted);
 }
 
-.orbit-node--1 { left: 49%; top: 5.2%; --node-rgb: var(--teal-rgb); }
-.orbit-node--2 { left: 81%; top: 32%; --node-rgb: var(--blue-rgb); }
-.orbit-node--3 { left: 69%; top: 78%; --node-rgb: var(--gold-rgb); }
-.orbit-node--4 { left: 24%; top: 78%; --node-rgb: var(--coral-rgb); }
-.orbit-node--5 { left: 11%; top: 32%; --node-rgb: var(--violet-rgb); }
+.orbit-node--1 { left: 50%; top: 4.8%; --node-rgb: var(--gold-rgb); }
+.orbit-node--2 { left: 88%; top: 50%; --node-rgb: var(--violet-rgb); }
+.orbit-node--3 { left: 50%; top: 94.8%; --node-rgb: var(--blue-rgb); }
+.orbit-node--4 { left: 12%; top: 50%; --node-rgb: var(--teal-rgb); }
 
 .slide--title .slide-foot {
   margin-top: 4px;
