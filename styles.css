@@ -941,6 +941,23 @@ svg {
 .chip--gold { --chip-rgb: var(--gold-rgb); }
 .chip--violet { --chip-rgb: var(--violet-rgb); }
 
+.chip.chip--core {
+  border-color: rgb(var(--chip-rgb));
+  background: rgb(var(--chip-rgb));
+  color: #fffdf7;
+  box-shadow: 0 8px 20px -14px rgba(var(--chip-rgb), 0.95);
+}
+
+.chip.chip--core .dot {
+  background: #fffdf7;
+}
+
+.theme-works .chip.chip--core {
+  min-height: 34px;
+  padding: 5px 13px 5px 11px;
+  font-size: 19px;
+}
+
 .bullets {
   display: flex;
   flex-direction: column;
@@ -1321,8 +1338,7 @@ svg {
 }
 
 .title-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.17fr) minmax(0, 0.83fr);
+  display: flex;
   align-items: center;
   gap: 30px;
   height: 100%;
@@ -1332,6 +1348,8 @@ svg {
 .title-copy {
   align-self: center;
   padding-top: 8px;
+  width: 100%;
+  max-width: 1500px;
 }
 
 .title-kicker {
@@ -1393,7 +1411,7 @@ svg {
 }
 
 .hero-deck {
-  max-width: 780px;
+  max-width: 1180px;
   margin: 0;
   font-size: 31px;
   line-height: 1.5;
@@ -1407,10 +1425,10 @@ svg {
 
 .title-pair {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-  margin: 26px 0 18px;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0 22px;
   color: var(--ink);
   font-family: var(--font-display);
   font-weight: 700;
@@ -1422,6 +1440,7 @@ svg {
   display: flex;
   flex-direction: column;
   gap: 3px;
+  min-width: 0;
 }
 
 .title-pair-item .big {
@@ -1430,6 +1449,7 @@ svg {
   line-height: 1.02;
   letter-spacing: -0.06em;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .title-pair-item .lede {
@@ -1440,17 +1460,19 @@ svg {
   line-height: 1.06;
   letter-spacing: -0.025em;
   color: var(--teal);
+  white-space: nowrap;
 }
 
 .title-pair-amp {
   display: block;
-  margin: 1px 0 2px;
+  margin: 0;
   font-family: var(--font-math);
-  font-size: 48px;
+  font-size: 56px;
   font-style: italic;
   font-weight: 500;
   line-height: 1;
   color: var(--gold);
+  align-self: center;
 }
 
 .title-meta {
@@ -1948,7 +1970,7 @@ svg {
 .theme-bands {
   display: flex;
   flex-direction: column;
-  gap: 13px;
+  gap: 16px;
   height: auto;
   justify-content: flex-start;
 }
@@ -1959,8 +1981,8 @@ svg {
   grid-template-columns: 76px minmax(0, 1.12fr) minmax(0, 1.3fr) 190px;
   align-items: center;
   gap: 19px;
-  min-height: 123px;
-  padding: 17px 22px 17px 17px;
+  min-height: 136px;
+  padding: 19px 22px 19px 17px;
   border: 1px solid rgba(var(--theme-rgb), 0.27);
   border-radius: 22px;
   background: linear-gradient(105deg, rgba(251, 249, 243, 0.9), rgba(var(--theme-rgb), 0.075));
